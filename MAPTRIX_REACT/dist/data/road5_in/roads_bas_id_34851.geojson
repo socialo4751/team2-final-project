@@ -1,0 +1,11 @@
+{
+"type": "FeatureCollection",
+"name": "roads_bas_id_34851",
+"crs": { "type": "name", "properties": { "name": "urn:ogc:def:crs:OGC:1.3:CRS84" } },
+"features": [
+{ "type": "Feature", "properties": { "ALWNC_DE": "20100226", "RDS_MAN_NO": 204, "MVM_RES_CD": "90", "RN": "보문로323번길", "RN_CD": "4295364", "ROAD_BT": 8.0, "ROAD_LT": 125.0, "SIG_CD": "30140", "WDR_RD_CD": "3", "RDS_DPN_SE": "1", "BAS_ID": "34851", "ROAD_ID": "204_30140", "RN_IDX": "보문로323번길_0" }, "geometry": { "type": "LineString", "coordinates": [ [ 127.418041764075213, 36.33058105089389 ], [ 127.41746799165756, 36.331608396318096 ] ] } },
+{ "type": "Feature", "properties": { "ALWNC_DE": "20100226", "RDS_MAN_NO": 77, "MVM_RES_CD": "90", "RN": "선화로97번길", "RN_CD": "4295467", "ROAD_BT": 8.0, "ROAD_LT": 46.0, "SIG_CD": "30140", "WDR_RD_CD": "3", "RDS_DPN_SE": "1", "BAS_ID": "34851", "ROAD_ID": "77_30140", "RN_IDX": "선화로97번길_0" }, "geometry": { "type": "LineString", "coordinates": [ [ 127.417453589698923, 36.330630203425656 ], [ 127.416978049347961, 36.33046780833012 ] ] } },
+{ "type": "Feature", "properties": { "ALWNC_DE": "20100226", "RDS_MAN_NO": 78, "MVM_RES_CD": "90", "RN": "선화로97번길", "RN_CD": "4295467", "ROAD_BT": 8.0, "ROAD_LT": 35.0, "SIG_CD": "30140", "WDR_RD_CD": "3", "RDS_DPN_SE": "1", "BAS_ID": "34851", "ROAD_ID": "78_30140", "RN_IDX": "선화로97번길_1" }, "geometry": { "type": "LineString", "coordinates": [ [ 127.417337261463388, 36.330838147758868 ], [ 127.416971064883413, 36.330719286210503 ] ] } },
+{ "type": "Feature", "properties": { "ALWNC_DE": "20100226", "RDS_MAN_NO": 846, "MVM_RES_CD": "90", "RN": "선화로97번길", "RN_CD": "4295467", "ROAD_BT": 8.0, "ROAD_LT": 401.0, "SIG_CD": "30140", "WDR_RD_CD": "3", "RDS_DPN_SE": "0", "BAS_ID": "34851", "ROAD_ID": "846_30140", "RN_IDX": "선화로97번길_2" }, "geometry": { "type": "LineString", "coordinates": [ [ 127.417576506324451, 36.330410489291367 ], [ 127.417576503803801, 36.330410493796222 ], [ 127.417453589698923, 36.330630203425656 ], [ 127.417337261463388, 36.330838147758868 ], [ 127.41704940580442, 36.331352662835968 ], [ 127.41701138726701, 36.331418197972958 ] ] } }
+]
+}

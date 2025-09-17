@@ -1,0 +1,11 @@
+{
+"type": "FeatureCollection",
+"name": "roads_bas_id_34924",
+"crs": { "type": "name", "properties": { "name": "urn:ogc:def:crs:OGC:1.3:CRS84" } },
+"features": [
+{ "type": "Feature", "properties": { "ALWNC_DE": "20100323", "RDS_MAN_NO": 1622, "MVM_RES_CD": "90", "RN": "중교로73번길", "RN_CD": "4295558", "ROAD_BT": 6.0, "ROAD_LT": 188.0, "SIG_CD": "30140", "WDR_RD_CD": "3", "RDS_DPN_SE": "0", "BAS_ID": "34924", "ROAD_ID": "1622_30140", "RN_IDX": "중교로73번길_0" }, "geometry": { "type": "LineString", "coordinates": [ [ 127.427737341277151, 36.326712451365616 ], [ 127.427292496751079, 36.327471191427051 ], [ 127.427218027105511, 36.327553035613249 ] ] } },
+{ "type": "Feature", "properties": { "ALWNC_DE": "20100226", "RDS_MAN_NO": 891, "MVM_RES_CD": "90", "RN": "중앙로156번길", "RN_CD": "4295569", "ROAD_BT": 8.0, "ROAD_LT": 268.0, "SIG_CD": "30140", "WDR_RD_CD": "3", "RDS_DPN_SE": "0", "BAS_ID": "34924", "ROAD_ID": "891_30140", "RN_IDX": "중앙로156번길_0" }, "geometry": { "type": "LineString", "coordinates": [ [ 127.427625179740659, 36.32770363886705 ], [ 127.427846083516044, 36.327319930184707 ], [ 127.428118652664097, 36.326846464865632 ] ] } },
+{ "type": "Feature", "properties": { "ALWNC_DE": "20100226", "RDS_MAN_NO": 237, "MVM_RES_CD": "90", "RN": "중앙로156번길", "RN_CD": "4295569", "ROAD_BT": 8.0, "ROAD_LT": 81.0, "SIG_CD": "30140", "WDR_RD_CD": "3", "RDS_DPN_SE": "1", "BAS_ID": "34924", "ROAD_ID": "237_30140", "RN_IDX": "중앙로156번길_1" }, "geometry": { "type": "LineString", "coordinates": [ [ 127.427846083516044, 36.327319930184707 ], [ 127.427921444853681, 36.32735829453685 ], [ 127.428103510645727, 36.327433604537944 ], [ 127.42864570047783, 36.327657888001951 ] ] } },
+{ "type": "Feature", "properties": { "ALWNC_DE": "20100226", "RDS_MAN_NO": 996, "MVM_RES_CD": "90", "RN": "중앙로156번길", "RN_CD": "4295569", "ROAD_BT": 8.0, "ROAD_LT": 12.0, "SIG_CD": "30140", "WDR_RD_CD": "3", "RDS_DPN_SE": "2", "BAS_ID": "34924", "ROAD_ID": "996_30140", "RN_IDX": "중앙로156번길_2" }, "geometry": { "type": "LineString", "coordinates": [ [ 127.428103510645727, 36.327433604537944 ], [ 127.428040454774077, 36.327532012107049 ] ] } }
+]
+}

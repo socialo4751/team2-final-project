@@ -1,0 +1,10 @@
+{
+"type": "FeatureCollection",
+"name": "roads_bas_id_34573",
+"crs": { "type": "name", "properties": { "name": "urn:ogc:def:crs:OGC:1.3:CRS84" } },
+"features": [
+{ "type": "Feature", "properties": { "ALWNC_DE": "20090714", "RDS_MAN_NO": 998, "MVM_RES_CD": "90", "RN": "동서대로", "RN_CD": "2010003", "ROAD_BT": 3.0, "ROAD_LT": 16500.0, "SIG_CD": "30110", "WDR_RD_CD": "2", "RDS_DPN_SE": "1", "BAS_ID": "34573", "ROAD_ID": "998_30110", "RN_IDX": "동서대로_0" }, "geometry": { "type": "LineString", "coordinates": [ [ 127.438990226168244, 36.349911840705673 ], [ 127.439422648127774, 36.349112967468763 ] ] } },
+{ "type": "Feature", "properties": { "ALWNC_DE": "20100108", "RDS_MAN_NO": 2, "MVM_RES_CD": "90", "RN": "가양로", "RN_CD": "3164002", "ROAD_BT": 12.0, "ROAD_LT": 1630.0, "SIG_CD": "30110", "WDR_RD_CD": "3", "RDS_DPN_SE": "0", "BAS_ID": "34573", "ROAD_ID": "2_30110", "RN_IDX": "가양로_0" }, "geometry": { "type": "LineString", "coordinates": [ [ 127.441306070611219, 36.349773256456743 ], [ 127.441382007494255, 36.350754509655495 ] ] } },
+{ "type": "Feature", "properties": { "ALWNC_DE": "20100108", "RDS_MAN_NO": 669, "MVM_RES_CD": "90", "RN": "합내로", "RN_CD": "3164029", "ROAD_BT": 12.0, "ROAD_LT": 794.0, "SIG_CD": "30110", "WDR_RD_CD": "3", "RDS_DPN_SE": "0", "BAS_ID": "34573", "ROAD_ID": "669_30110", "RN_IDX": "합내로_0" }, "geometry": { "type": "LineString", "coordinates": [ [ 127.440043077751056, 36.34933048681529 ], [ 127.439978786156885, 36.349812892039694 ], [ 127.439913878835696, 36.350237273329753 ] ] } }
+]
+}

@@ -1,0 +1,12 @@
+{
+"type": "FeatureCollection",
+"name": "roads_bas_id_35237",
+"crs": { "type": "name", "properties": { "name": "urn:ogc:def:crs:OGC:1.3:CRS84" } },
+"features": [
+{ "type": "Feature", "properties": { "ALWNC_DE": "20100423", "MVM_RES_CD": "90", "RN": "문예로", "ROAD_BT": 35.0, "ROAD_LT": 450.0, "SIG_CD": "30170", "WDR_RD_CD": "3", "BAS_ID": "35237" }, "geometry": { "type": "LineString", "coordinates": [ [ 127.390229777704889, 36.353560556282048 ], [ 127.390229778512364, 36.353560556278772 ] ] } },
+{ "type": "Feature", "properties": { "ALWNC_DE": "20100423", "MVM_RES_CD": "90", "RN": "문예로", "ROAD_BT": 35.0, "ROAD_LT": 2010.0, "SIG_CD": "30170", "WDR_RD_CD": "3", "BAS_ID": "35237" }, "geometry": { "type": "LineString", "coordinates": [ [ 127.390229777678641, 36.353560550977853 ], [ 127.390229777704889, 36.353560556282048 ], [ 127.390239516071247, 36.355528741986099 ] ] } },
+{ "type": "Feature", "properties": { "ALWNC_DE": "20100423", "MVM_RES_CD": "90", "RN": "둔산로123번길", "ROAD_BT": 6.0, "ROAD_LT": 252.0, "SIG_CD": "30170", "WDR_RD_CD": "3", "BAS_ID": "35237" }, "geometry": { "type": "LineString", "coordinates": [ [ 127.387694217882867, 36.353565628186182 ], [ 127.387694217905334, 36.353565632820697 ] ] } },
+{ "type": "Feature", "properties": { "ALWNC_DE": "20100423", "MVM_RES_CD": "90", "RN": "둔산로137번길", "ROAD_BT": 6.0, "ROAD_LT": 253.0, "SIG_CD": "30170", "WDR_RD_CD": "3", "BAS_ID": "35237" }, "geometry": { "type": "LineString", "coordinates": [ [ 127.38925780352038, 36.353562501782143 ], [ 127.389257803542947, 36.35356250582484 ] ] } },
+{ "type": "Feature", "properties": { "ALWNC_DE": "20100423", "MVM_RES_CD": "90", "RN": "둔산중로78번길", "ROAD_BT": 20.0, "ROAD_LT": 312.0, "SIG_CD": "30170", "WDR_RD_CD": "3", "BAS_ID": "35237" }, "geometry": { "type": "LineString", "coordinates": [ [ 127.386749327660226, 36.353567501459402 ], [ 127.387694217905334, 36.353565632820697 ], [ 127.389257803542947, 36.35356250582484 ], [ 127.390229777704889, 36.353560556282048 ] ] } }
+]
+}

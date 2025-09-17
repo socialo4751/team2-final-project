@@ -1,0 +1,80 @@
+.point-history-popup-overlay {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: rgba(0, 0, 0, 0.5);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    z-index: 1000;
+}
+
+.point-history-popup-content {
+    margin: 30px;
+    background: #fff;
+    padding: 20px;
+    border-radius: 10px;
+    width: 90%;
+    max-width: 400px;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+    position: relative;
+}
+
+.point-history-popup-content h3 {
+    text-align: center;
+    margin-top: 0;
+    color: #333;
+}
+
+.point-history-popup-content .close-button {
+    position: absolute;
+    top: 10px;
+    right: 10px;
+    background: none;
+    border: none;
+    font-size: 24px;
+    cursor: pointer;
+    color: #666;
+}
+
+.history-list {
+    list-style: none;
+    padding: 0;
+    margin-top: 20px;
+}
+
+.history-item {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 10px 0;
+    border-bottom: 1px solid #eee;
+}
+
+.history-item:last-child {
+    border-bottom: none;
+}
+
+.history-type {
+    flex: 1;
+    font-weight: bold;
+    color: #555;
+}
+
+.history-points {
+    color: #007bff;
+    font-weight: bold;
+    margin-right: 10px;
+}
+
+.history-date {
+    color: #999;
+    font-size: 0.8em;
+}
+
+.error-message {
+    color: red;
+    text-align: center;
+}

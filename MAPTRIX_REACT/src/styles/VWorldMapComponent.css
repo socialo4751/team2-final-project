@@ -1,0 +1,541 @@
+        /* 기본 HTML 요소 초기화 */
+        body, html {
+            margin: 0;
+            padding: 0;
+            height: 100%; /* 뷰포트 전체 높이 사용 */
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background-color: #f0f2f5;
+            /* overflow: hidden; */ /* 전체 페이지 스크롤바가 필요 없도록 */
+        }
+
+        /* 메인 컨테이너 - 사이드바와 지도 영역을 포함 */
+        .main-container {
+            display: flex;
+            width: 100%;
+            height: 100%;
+        }
+
+        /* 왼쪽 사이드바 스타일 */
+        .sidebar {
+            flex: 0 0 35%; /* 너비 35% 고정 */
+            background-color: #ffffff;
+            padding: 20px;
+            box-shadow: 2px 0 8px rgba(0,0,0,0.1);
+            overflow-y: auto; /* 내용이 길어지면 스크롤 */
+            box-sizing: border-box; /* 패딩이 너비에 포함되도록 */
+            display: flex;
+            flex-direction: column; /* 내부 요소들을 세로로 정렬 */
+        }
+
+        .sidebar h2 {
+            color: #333;
+            margin-top: 0;
+            margin-bottom: 20px;
+            font-size: 1.5em;
+            border-bottom: 1px solid #eee;
+            padding-bottom: 10px;
+        }
+
+        .sidebar .button-group {
+            margin-bottom: 20px; /* 버튼 그룹 아래 여백 */
+        }
+
+        .sidebar .button-group button {
+            display: block; /* 버튼을 세로로 정렬 */
+            width: 100%;
+            padding: 12px 15px;
+            margin-bottom: 10px;
+            border: none;
+            border-radius: 5px;
+            background-color: #007bff;
+            color: white;
+            font-size: 1em;
+            cursor: pointer;
+            transition: background-color 0.2s ease;
+            box-sizing: border-box;
+        }
+
+        .sidebar .button-group button:hover {
+            background-color: #0056b3;
+        }
+
+        /* 동선 유형 선택 버튼 그룹 스타일 (수정됨) */
+        .log-type-buttons {
+            display: flex; /* 내부 버튼들을 가로로 정렬 */
+            justify-content: space-between; /* 버튼들 사이에 균등한 공간 배분 */
+            gap: 10px; /* 버튼들 사이의 간격 */
+            margin-bottom: 20px; /* 아래쪽 여백 */
+            padding-top: 10px;
+            border-top: 1px dashed #eee; /* 구분선 */
+            /* JavaScript로 display를 'none'/'flex' 토글 */
+        }
+
+        .log-type-buttons button {
+            flex: 1; /* 3등분하여 공간을 균등하게 차지 */
+            padding: 10px 5px; /* 패딩 조정 */
+            margin: 0; /* flex 컨테이너에서 gap으로 간격 처리하므로 margin 0 */
+            background-color: #6c757d; /* 회색 계열 */
+            font-size: 0.9em; /* 폰트 사이즈 조정 */
+        }
+
+        .log-type-buttons button:hover {
+            background-color: #5a6268;
+        }
+
+        .sidebar .log-list {
+            /* margin-top: 30px; // 이전 위치의 margin-top */
+            flex-grow: 1; /* 남은 공간을 차지하도록 */
+        }
+
+        .sidebar .log-list h3 {
+            color: #555;
+            margin-bottom: 15px;
+            font-size: 1.2em;
+            border-bottom: 1px dashed #eee;
+            padding-bottom: 8px;
+        }
+
+        .sidebar .log-list ul {
+            list-style: none;
+            padding: 0;
+            margin: 0;
+        }
+
+        .sidebar .log-list li {
+            padding: 10px 0;
+            border-bottom: 1px solid #eee;
+            cursor: pointer;
+            transition: background-color 0.2s ease;
+            color: #444;
+        }
+
+        .sidebar .log-list li:hover {
+            background-color: #f8f8f8;
+        }
+
+        .sidebar .log-list li:last-child {
+            border-bottom: none; /* 마지막 항목은 선 없음 */
+        }
+
+        /* 오른쪽 지도 영역 스타일 */
+        .map-area {
+            position: absolute;
+            top: 0;
+            left: 0;
+            z-index: 0;
+            width: 100%;
+            height: 100%;
+        }
+
+        .map-controls {
+            position: absolute;
+            bottom: 10px;
+            right: 10px;
+            z-index: 555;
+            display: flex;
+            flex-direction: column;
+            gap: 10px;
+        }
+
+        #vmap {
+            width: 100%;
+            height: 100%; /* 부모 .map-area의 높이를 꽉 채우도록 */
+        }
+
+        .stampBTn {
+            background-color: #233067; /* 초록색 */
+            color: white;
+            padding: 20px 35px;
+            border: none;
+            border-radius: 5px;
+            cursor: pointer;
+            font-size: 1.5em;
+            transition: background-color 0.2s ease;
+        }
+        
+        .dBTn{
+            box-sizing: border-box;
+            color: white;
+            padding: 15px 25px;
+            border: none;
+            border-radius: 5px;
+            cursor: pointer;
+            font-size: 1em;
+            transition: background-color 0.2s ease;
+        }
+
+        .me{
+            background-color: #812222; /* 초록색 */
+        }
+
+        .dj{
+            background-color: #2c487c;
+        }
+
+        .map-controls .btn-group{
+            width: 220px;
+            display: flex;
+            justify-content: space-between;
+        }
+
+        .info-panel {
+            position: absolute;
+            top: 150px;
+            left: 10px;
+            z-index: 999; /* 지도 위에 표시되도록 */
+            display: flex;
+            flex-direction: column;
+            /* gap: 10px; */
+            background-color: rgba(255, 255, 255, 0.8); /* 반투명 배경 */
+            padding: 15px;
+            border-radius: 8px;
+        }
+
+        .image-container {
+            margin-top: 16px;
+            width: 100%;
+            height: 192px;
+            background-color: #f3f4f6;
+            border-radius: 8px;
+            overflow: hidden;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+        }
+        
+        .store-image {
+            width: 100%;
+            object-fit: cover;
+            border-radius: 8px;
+        }
+
+.map-overlay-controls-right{
+    position: absolute;
+    top: 15px;
+    right: 15px;
+    z-index: 1000;
+    display: flex;
+    gap: 8px;
+}
+
+.map-control-btn{
+    padding: 8px 12px;
+    font-size: 14px;
+    font-weight: bold;
+    color: #0a3d62;
+    background-color: white;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    cursor: pointer;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+    transition: all 0.2s;
+}
+
+/* 카테고리 버튼 그룹 */
+.category-button-group {
+    position: absolute;
+    z-index: 10;
+    top: 75px;
+    right: 10px;
+    display: flex;
+    flex-direction: row; /* 버튼을 가로로 배열 */
+    gap: 7px; /* 버튼 사이 간격 */
+    margin-top: 10px;
+    padding: 10px;
+    background-color: rgba(255, 255, 255, 0.9);
+    border-radius: 8px;
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.2);
+}
+
+.category-button-group2 {
+    position: absolute;
+    z-index: 10;
+    top: 145px;
+    right: 10px;
+    display: flex;
+    flex-direction: row; /* 버튼을 가로로 배열 */
+    gap: 7px; /* 버튼 사이 간격 */
+    margin-top: 10px;
+    padding: 10px;
+    background-color: rgba(255, 255, 255, 0.9);
+    border-radius: 8px;
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.2);
+}
+
+/* 개별 카테고리 버튼 */
+.category-btn {
+    padding: 10px 13px;
+    font-size: 11px;
+    font-weight: bold;
+    color: #4A4A4A;
+    background-color: #E8E8E8;
+    border: none;
+    border-radius: 20px; /* 둥근 모서리 */
+    cursor: pointer;
+    transition: all 0.2s ease-in-out;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.category-btn.selected{
+    background-color: #001F60; 
+    color : #FFE800;
+}
+
+/* 
+.category-btn:hover {
+    background-color: #868686; 
+    color : #FFE800;
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+} */
+
+/* 선택된 버튼 스타일 (선택 상태를 표시하고 싶을 때 사용) */
+/* .category-btn.active {
+    background-color: #007bff;
+    color: #ffffff;
+} */
+
+/* 아이콘을 추가하고 싶을 경우 */
+/* .category-btn::before {
+    content: '';
+    display: inline-block;
+    width: 16px;
+    height: 16px;
+    margin-right: 8px;
+    background-size: contain;
+    background-repeat: no-repeat;
+}
+.category-btn.my-interest::before {
+    background-image: url('/path/to/my-interest-icon.png');
+}
+.category-btn.festival::before {
+    background-image: url('/path/to/festival-icon.png');
+} */
+
+
+
+
+.festival-info-panel {
+    position: fixed;
+    bottom: 0;
+    left: 0;
+    width: 100%;
+    max-height: 50vh; /* 화면 높이의 절반까지 */
+    background-color: white;
+    box-shadow: 0 -2px 10px rgba(0, 0, 0, 0.1);
+    border-top-left-radius: 12px;
+    border-top-right-radius: 12px;
+    padding: 20px;
+    box-sizing: border-box;
+    overflow-y: auto;
+    z-index: 1000;
+    /* 슬라이드 애니메이션을 위한 초기 상태 */
+    transform: translateY(100%);
+    transition: transform 0.3s ease-out; /* 부드러운 애니메이션 효과 */
+}
+
+/* 패널이 나타났을 때의 상태 */
+.festival-info-panel.visible {
+    height: 50%;
+    transform: translateY(0);
+}
+
+.festival-info-panel h3 {
+    margin-top: 0;
+    color: #333;
+}
+
+.festival-info-panel p {
+    margin: 5px 0;
+    color: #666;
+    line-height: 1.5;
+}
+
+.festival-info-panel strong {
+    color: #444;
+}
+
+.festival-info-panel button {
+    margin-top: 15px;
+    padding: 8px 16px;
+    background-color: #007bff;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    font-size: 14px;
+}
+
+/* 기본 상태 (관심 없음) */
+.likeButton {
+    padding: 10px 20px;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    color: #fff;
+    background-color: #cccccc; /* 회색 배경 */
+    transition: background-color 0.3s ease;
+}
+
+/* 'like' 클래스가 추가된 상태 (관심 있음) */
+.likeButton.like {
+    background-color: #ff6347; /* 붉은색 배경 */
+}
+
+
+/* 리스트 */
+
+.store-list-container {
+    position: fixed; /* 화면에 고정 */
+    bottom: 0; /* 화면 아래에 배치 */
+    left: 0;
+    width: 100%; /* 화면 전체 너비 */
+    height: 0; /* 초기 높이는 0 (숨김) */
+    background-color: white; /* 배경색 */
+    border-top-left-radius: 15px; /* 상단 모서리 둥글게 */
+    border-top-right-radius: 15px;
+    box-shadow: 0 -2px 10px rgba(0, 0, 0, 0.2); /* 그림자 효과 */
+    transition: height 0.3s ease-in-out; /* 애니메이션 효과 */
+    overflow-y: auto; /* 내용이 넘치면 스크롤바 생성 */
+    padding: 0; /* 초기 패딩 0 */
+}
+
+/* 창이 열렸을 때의 상태 */
+.store-list-container.open {
+    box-sizing: border-box;
+    height: 50%; /* 높이를 50%로 확장 */
+    padding: 15px; /* 내부 여백 추가 */
+}
+
+/* 목록 스타일 */
+.store-list-container ul {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+
+.store-list-container li {
+    padding: 10px;
+    border-bottom: 1px solid #eee;
+    cursor: pointer;
+}
+
+
+
+/* 팝업 */
+.myStampPopup{
+    position: absolute;
+    left : 20px;
+    top : 150px;
+    z-index: 1000;
+    height: 500px;
+}
+
+.myStampPopupButton {
+  position: absolute;
+  top: 87px;
+  left : 20px;
+  z-index: 999;
+  
+  background-color: #001F60; 
+  color: #FFE800; 
+  border: 2px solid #FFE800; 
+  padding: 12px 17px;
+  border-radius: 50px;
+  font-size: 18px;
+  font-weight: bold;
+  cursor: pointer;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.2);
+  transition: all 0.3s ease; /* 호버 효과를 위한 전환 */
+}
+
+
+.login{
+    height: 300px;
+    display: flex;
+}
+
+.login-prompt {
+  /* 컴포넌트 전체를 가운데로 정렬하고 그림자 추가 */
+  margin: auto;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  width: 300px;
+  padding: 40px 20px;
+  background-color: #fff;
+  border-radius: 12px;
+  font-family: Arial, sans-serif;
+  text-align: center;
+}
+
+.login-prompt h2 {
+  /* 제목 스타일 */
+  margin-bottom: 25px;
+  color: #333;
+  font-size: 24px;
+  font-weight: bold;
+}
+
+.login-button {
+  /* 버튼 스타일 */
+  width: 100%;
+  padding: 12px;
+  border: none;
+  border-radius: 8px;
+  background-color: #4CAF50; /* 버튼 색상 */
+  color: #fff;
+  font-size: 16px;
+  font-weight: bold;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+}
+
+.login-button:hover {
+  /* 마우스 올렸을 때 색상 변경 */
+  background-color: #45a049;
+}
+
+
+
+
+/*
+ * Coin styles
+ */
+
+/*
+* SweetAlert2 컨테이너를 기준으로 코인 위치를 잡도록 설정
+*/
+/* .swal2-container {
+  position: relative !important;
+} */
+
+/*
+ * 코인(Coin) 스타일 - position: fixed로 변경
+ * z-index를 높여 SweetAlert2보다 위에 오도록 설정
+ */
+.coin {
+  position: fixed;
+  background-color: gold;
+  border-radius: 50%;
+  transform-style: preserve-3d;
+  backface-visibility: hidden;
+  opacity: 1;
+  box-shadow: 0 0 5px rgba(0, 0, 0, 0.2);
+  opacity: 0;
+  transition: opacity 0.5s;
+  z-index: 99999; /* SweetAlert2의 z-index보다 높게 설정 */
+}
+
+/* 동전의 뒷면 효과 */
+.coin::before {
+  content: '';
+  position: absolute;
+  width: 100%;
+  height: 100%;
+  border-radius: 50%;
+  background-color: darkgoldenrod;
+  transform: rotateY(180deg);
+}

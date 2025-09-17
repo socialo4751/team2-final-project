@@ -1,0 +1,8 @@
+{
+"type": "FeatureCollection",
+"name": "roads_bas_id_34396",
+"crs": { "type": "name", "properties": { "name": "urn:ogc:def:crs:OGC:1.3:CRS84" } },
+"features": [
+{ "type": "Feature", "properties": { "ALWNC_DE": "20100511", "RDS_MAN_NO": 471, "MVM_RES_CD": "90", "RN": "선비마을로", "RN_CD": "3168015", "ROAD_BT": 15.0, "ROAD_LT": 2638.0, "SIG_CD": "30230", "WDR_RD_CD": "3", "RDS_DPN_SE": "0", "BAS_ID": "34396", "ROAD_ID": "471_30230", "RN_IDX": "선비마을로_0" }, "geometry": { "type": "LineString", "coordinates": [ [ 127.432028912825061, 36.371993131239414 ], [ 127.431795170025367, 36.372173500099613 ], [ 127.430791902681918, 36.373050201751283 ], [ 127.429612048453308, 36.374202562937676 ], [ 127.429300516623982, 36.37453838001791 ], [ 127.427892653020265, 36.37459317537931 ] ] } }
+]
+}

@@ -1,0 +1,8 @@
+{
+"type": "FeatureCollection",
+"name": "roads_bas_id_34386",
+"crs": { "type": "name", "properties": { "name": "urn:ogc:def:crs:OGC:1.3:CRS84" } },
+"features": [
+{ "type": "Feature", "properties": { "ALWNC_DE": "20100420", "RDS_MAN_NO": 698, "MVM_RES_CD": "90", "RN": "중리서로", "RN_CD": "3168031", "ROAD_BT": 20.0, "ROAD_LT": 1642.0, "SIG_CD": "30230", "WDR_RD_CD": "3", "RDS_DPN_SE": "0", "BAS_ID": "34386", "ROAD_ID": "698_30230", "RN_IDX": "중리서로_0" }, "geometry": { "type": "LineString", "coordinates": [ [ 127.423198037824363, 36.366343225802702 ], [ 127.423313086135721, 36.367749879324968 ], [ 127.423548732225356, 36.368780817081962 ] ] } }
+]
+}

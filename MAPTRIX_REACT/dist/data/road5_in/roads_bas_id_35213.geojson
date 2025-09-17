@@ -1,0 +1,9 @@
+{
+"type": "FeatureCollection",
+"name": "roads_bas_id_35213",
+"crs": { "type": "name", "properties": { "name": "urn:ogc:def:crs:OGC:1.3:CRS84" } },
+"features": [
+{ "type": "Feature", "properties": { "ALWNC_DE": "20100423", "RDS_MAN_NO": 797, "MVM_RES_CD": "90", "RN": "대덕대로335번길", "RN_CD": "4298183", "ROAD_BT": 6.0, "ROAD_LT": 258.0, "SIG_CD": "30170", "WDR_RD_CD": "3", "RDS_DPN_SE": "0", "BAS_ID": "35213", "ROAD_ID": "797_30170", "RN_IDX": "대덕대로335번길_0" }, "geometry": { "type": "LineString", "coordinates": [ [ 127.379526536636064, 36.362919635944124 ], [ 127.378716753578956, 36.362921925808138 ], [ 127.37749028510801, 36.362925386076419 ], [ 127.376656836440617, 36.362927725635544 ] ] } },
+{ "type": "Feature", "properties": { "ALWNC_DE": "20100423", "RDS_MAN_NO": 1482, "MVM_RES_CD": "90", "RN": "청사서로54번길", "RN_CD": "4709118", "ROAD_BT": 6.0, "ROAD_LT": 185.0, "SIG_CD": "30170", "WDR_RD_CD": "3", "RDS_DPN_SE": "0", "BAS_ID": "35213", "ROAD_ID": "1482_30170", "RN_IDX": "청사서로54번길_0" }, "geometry": { "type": "LineString", "coordinates": [ [ 127.376655564183679, 36.362609041859159 ], [ 127.377488512625803, 36.362607882618143 ], [ 127.378715152750914, 36.362606161091357 ] ] } }
+]
+}

@@ -1,0 +1,41 @@
+/* src/components/ActivityItem.css */
+.activity-item {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 12px 0;
+    border-bottom: 1px solid #eee;
+    font-size: 1em;
+}
+
+.activity-item:last-child {
+    border-bottom: none; /* 마지막 항목에는 줄 없음 */
+}
+
+.activity-name {
+    flex-grow: 1; /* 이름이 공간을 차지하도록 */
+    font-weight: 500;
+    color: #333;
+}
+
+.activity-time {
+    color: #888;
+    font-size: 0.9em;
+    margin-left: 10px;
+    white-space: nowrap; /* 줄바꿈 방지 */
+}
+
+.activity-status {
+    background-color: #e9ecef;
+    color: #495057;
+    padding: 4px 8px;
+    border-radius: 5px;
+    font-size: 0.8em;
+    margin-left: 10px;
+}
+
+.status-visited {
+    background-color: #d4edda;
+    color: #155724;
+    font-weight: bold;
+}

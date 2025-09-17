@@ -1,0 +1,11 @@
+{
+"type": "FeatureCollection",
+"name": "roads_bas_id_34843",
+"crs": { "type": "name", "properties": { "name": "urn:ogc:def:crs:OGC:1.3:CRS84" } },
+"features": [
+{ "type": "Feature", "properties": { "ALWNC_DE": "20100226", "RDS_MAN_NO": 552, "MVM_RES_CD": "90", "RN": "대종로593번길", "RN_CD": "4295176", "ROAD_BT": 15.0, "ROAD_LT": 95.0, "SIG_CD": "30140", "WDR_RD_CD": "3", "RDS_DPN_SE": "1", "BAS_ID": "34843", "ROAD_ID": "552_30140", "RN_IDX": "대종로593번길_0" }, "geometry": { "type": "LineString", "coordinates": [ [ 127.416739715199725, 36.333596274190548 ], [ 127.41667597656101, 36.333640995393402 ], [ 127.416354856832697, 36.333907108496291 ], [ 127.41599572353627, 36.334204729167944 ] ] } },
+{ "type": "Feature", "properties": { "ALWNC_DE": "20100226", "RDS_MAN_NO": 1739, "MVM_RES_CD": "90", "RN": "대종로601번길", "RN_CD": "4295179", "ROAD_BT": 5.0, "ROAD_LT": 61.0, "SIG_CD": "30140", "WDR_RD_CD": "3", "RDS_DPN_SE": "1", "BAS_ID": "34843", "ROAD_ID": "1739_30140", "RN_IDX": "대종로601번길_0" }, "geometry": { "type": "LineString", "coordinates": [ [ 127.415350847256178, 36.333694945319628 ], [ 127.415854409330805, 36.333331095372365 ] ] } },
+{ "type": "Feature", "properties": { "ALWNC_DE": "20100226", "RDS_MAN_NO": 311, "MVM_RES_CD": "90", "RN": "동서대로1440번길", "RN_CD": "4295255", "ROAD_BT": 8.0, "ROAD_LT": 34.0, "SIG_CD": "30140", "WDR_RD_CD": "3", "RDS_DPN_SE": "2", "BAS_ID": "34843", "ROAD_ID": "311_30140", "RN_IDX": "동서대로1440번길_0" }, "geometry": { "type": "LineString", "coordinates": [ [ 127.416590299549057, 36.334108333347075 ], [ 127.416471072443628, 36.334214202273635 ], [ 127.41653947930503, 36.334320816465471 ], [ 127.41653274525639, 36.334332149532599 ], [ 127.416555591081689, 36.334357690458859 ] ] } },
+{ "type": "Feature", "properties": { "ALWNC_DE": "20100226", "RDS_MAN_NO": 196, "MVM_RES_CD": "90", "RN": "동서대로1440번길", "RN_CD": "4295255", "ROAD_BT": 8.0, "ROAD_LT": 133.0, "SIG_CD": "30140", "WDR_RD_CD": "3", "RDS_DPN_SE": "1", "BAS_ID": "34843", "ROAD_ID": "196_30140", "RN_IDX": "동서대로1440번길_1" }, "geometry": { "type": "LineString", "coordinates": [ [ 127.417375804216704, 36.3347796930111 ], [ 127.416590299549057, 36.334108333347075 ], [ 127.416354856832697, 36.333907108496291 ] ] } }
+]
+}

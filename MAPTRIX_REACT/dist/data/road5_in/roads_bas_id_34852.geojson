@@ -1,0 +1,11 @@
+{
+"type": "FeatureCollection",
+"name": "roads_bas_id_34852",
+"crs": { "type": "name", "properties": { "name": "urn:ogc:def:crs:OGC:1.3:CRS84" } },
+"features": [
+{ "type": "Feature", "properties": { "ALWNC_DE": "20090714", "RDS_MAN_NO": 553, "MVM_RES_CD": "90", "RN": "선화로", "RN_CD": "3010011", "ROAD_BT": 13.0, "ROAD_LT": 2260.0, "SIG_CD": "30140", "WDR_RD_CD": "2", "RDS_DPN_SE": "1", "BAS_ID": "34852", "ROAD_ID": "553_30140", "RN_IDX": "선화로_0" }, "geometry": { "type": "LineString", "coordinates": [ [ 127.41927344822156, 36.329883229338904 ], [ 127.419269333615986, 36.329890651342247 ], [ 127.419134350965024, 36.330131005642315 ], [ 127.418988930687092, 36.330389951340734 ], [ 127.418738226860427, 36.330836360935763 ] ] } },
+{ "type": "Feature", "properties": { "ALWNC_DE": "20090714", "RDS_MAN_NO": 76, "MVM_RES_CD": "90", "RN": "선화로", "RN_CD": "3010011", "ROAD_BT": 13.0, "ROAD_LT": 2260.0, "SIG_CD": "30140", "WDR_RD_CD": "2", "RDS_DPN_SE": "2", "BAS_ID": "34852", "ROAD_ID": "76_30140", "RN_IDX": "선화로_1" }, "geometry": { "type": "LineString", "coordinates": [ [ 127.419134350965024, 36.330131005642315 ], [ 127.418938024345906, 36.330073124403633 ], [ 127.418804730991965, 36.330022754827588 ], [ 127.418787363931642, 36.33000322401432 ] ] } },
+{ "type": "Feature", "properties": { "ALWNC_DE": "20100226", "RDS_MAN_NO": 206, "MVM_RES_CD": "90", "RN": "선화로97번길", "RN_CD": "4295467", "ROAD_BT": 8.0, "ROAD_LT": 114.0, "SIG_CD": "30140", "WDR_RD_CD": "3", "RDS_DPN_SE": "1", "BAS_ID": "34852", "ROAD_ID": "206_30140", "RN_IDX": "선화로97번길_0" }, "geometry": { "type": "LineString", "coordinates": [ [ 127.417831738733881, 36.329964363700689 ], [ 127.418988930687092, 36.330389951340734 ] ] } },
+{ "type": "Feature", "properties": { "ALWNC_DE": "20100226", "RDS_MAN_NO": 846, "MVM_RES_CD": "90", "RN": "선화로97번길", "RN_CD": "4295467", "ROAD_BT": 8.0, "ROAD_LT": 401.0, "SIG_CD": "30140", "WDR_RD_CD": "3", "RDS_DPN_SE": "0", "BAS_ID": "34852", "ROAD_ID": "846_30140", "RN_IDX": "선화로97번길_1" }, "geometry": { "type": "LineString", "coordinates": [ [ 127.418115681372868, 36.329469866277101 ], [ 127.417831738733881, 36.329964363700689 ], [ 127.41761194042418, 36.330347162332941 ], [ 127.417576506324451, 36.330410489291367 ] ] } }
+]
+}

@@ -1,0 +1,11 @@
+{
+"type": "FeatureCollection",
+"name": "roads_bas_id_35367",
+"crs": { "type": "name", "properties": { "name": "urn:ogc:def:crs:OGC:1.3:CRS84" } },
+"features": [
+{ "type": "Feature", "properties": { "ALWNC_DE": "20090714", "MVM_RES_CD": "90", "RN": "도안동로", "ROAD_BT": 30.0, "ROAD_LT": 5380.0, "SIG_CD": "30170", "WDR_RD_CD": "2", "BAS_ID": "35367" }, "geometry": { "type": "LineString", "coordinates": [ [ 127.351648824849349, 36.309001849882236 ], [ 127.350624355976393, 36.311405221116836 ] ] } },
+{ "type": "Feature", "properties": { "ALWNC_DE": "20111014", "MVM_RES_CD": "90", "RN": "용소로", "ROAD_BT": 15.0, "ROAD_LT": 626.746, "SIG_CD": "30170", "WDR_RD_CD": "3", "BAS_ID": "35367" }, "geometry": { "type": "LineString", "coordinates": [ [ 127.348017470646894, 36.307984202788752 ], [ 127.349626328268499, 36.308420806676168 ], [ 127.351350471381778, 36.30891749518868 ], [ 127.351648839413954, 36.309001855078279 ] ] } },
+{ "type": "Feature", "properties": { "ALWNC_DE": "20111014", "MVM_RES_CD": "90", "RN": "원도안로", "ROAD_BT": 20.0, "ROAD_LT": 2638.68, "SIG_CD": "30170", "WDR_RD_CD": "3", "BAS_ID": "35367" }, "geometry": { "type": "LineString", "coordinates": [ [ 127.348007660678164, 36.308009978762257 ], [ 127.347578492246981, 36.309137850445786 ], [ 127.347375289414927, 36.309642131841215 ], [ 127.347174601983696, 36.310238840981413 ], [ 127.346914997196848, 36.310967885499821 ], [ 127.346657904529238, 36.31160693908388 ] ] } },
+{ "type": "Feature", "properties": { "ALWNC_DE": "20110629", "MVM_RES_CD": "90", "RN": "용소로12번길", "ROAD_BT": 12.0, "ROAD_LT": 338.537, "SIG_CD": "30170", "WDR_RD_CD": "3", "BAS_ID": "35367" }, "geometry": { "type": "LineString", "coordinates": [ [ 127.349154396242341, 36.308292739573169 ], [ 127.349154399516323, 36.308292731018078 ] ] } }
+]
+}

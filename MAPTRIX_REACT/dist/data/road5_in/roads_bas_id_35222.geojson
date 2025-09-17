@@ -1,0 +1,9 @@
+{
+"type": "FeatureCollection",
+"name": "roads_bas_id_35222",
+"crs": { "type": "name", "properties": { "name": "urn:ogc:def:crs:OGC:1.3:CRS84" } },
+"features": [
+{ "type": "Feature", "properties": { "ALWNC_DE": "20100423", "RDS_MAN_NO": 704, "MVM_RES_CD": "12", "RN": "월평로", "RN_CD": "3166040", "ROAD_BT": 20.0, "ROAD_LT": 107.0, "SIG_CD": "30170", "WDR_RD_CD": "3", "RDS_DPN_SE": "1", "BAS_ID": "35222", "ROAD_ID": "704_30170", "RN_IDX": "월평로_0" }, "geometry": { "type": "LineString", "coordinates": [ [ 127.362996381391611, 36.356165119403073 ], [ 127.36300111472255, 36.357133085963085 ] ] } },
+{ "type": "Feature", "properties": { "ALWNC_DE": "20100423", "RDS_MAN_NO": 703, "MVM_RES_CD": "12", "RN": "한밭대로570번길", "RN_CD": "4298601", "ROAD_BT": 20.0, "ROAD_LT": 170.0, "SIG_CD": "30170", "WDR_RD_CD": "3", "RDS_DPN_SE": "1", "BAS_ID": "35222", "ROAD_ID": "703_30170", "RN_IDX": "한밭대로570번길_0" }, "geometry": { "type": "LineString", "coordinates": [ [ 127.362054097852734, 36.357135180412754 ], [ 127.36300111472255, 36.357133085963085 ], [ 127.363950561509228, 36.357130975737284 ] ] } }
+]
+}

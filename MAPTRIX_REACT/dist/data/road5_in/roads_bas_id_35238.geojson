@@ -1,0 +1,9 @@
+{
+"type": "FeatureCollection",
+"name": "roads_bas_id_35238",
+"crs": { "type": "name", "properties": { "name": "urn:ogc:def:crs:OGC:1.3:CRS84" } },
+"features": [
+{ "type": "Feature", "properties": { "ALWNC_DE": "20100423", "RDS_MAN_NO": 516, "MVM_RES_CD": "90", "RN": "둔산북로90번길", "RN_CD": "4298330", "ROAD_BT": 20.0, "ROAD_LT": 502.0, "SIG_CD": "30170", "WDR_RD_CD": "3", "RDS_DPN_SE": "0", "BAS_ID": "35238", "ROAD_ID": "516_30170", "RN_IDX": "둔산북로90번길_0" }, "geometry": { "type": "LineString", "coordinates": [ [ 127.384563823694549, 36.355826774913893 ], [ 127.384562514992979, 36.355550811935757 ], [ 127.384553099111756, 36.353574427661961 ], [ 127.384553099087256, 36.353574422514043 ] ] } },
+{ "type": "Feature", "properties": { "ALWNC_DE": "20100423", "RDS_MAN_NO": 1422, "MVM_RES_CD": "90", "RN": "둔산로101번길", "RN_CD": "4298617", "ROAD_BT": 20.0, "ROAD_LT": 503.0, "SIG_CD": "30170", "WDR_RD_CD": "3", "RDS_DPN_SE": "0", "BAS_ID": "35238", "ROAD_ID": "1422_30170", "RN_IDX": "둔산로101번길_0" }, "geometry": { "type": "LineString", "coordinates": [ [ 127.385156618580993, 36.353572523361102 ], [ 127.38515662242429, 36.353573491762305 ], [ 127.385164460417613, 36.355547610070957 ], [ 127.385165567396868, 36.355825395460641 ] ] } }
+]
+}

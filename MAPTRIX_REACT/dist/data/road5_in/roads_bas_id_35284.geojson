@@ -1,0 +1,8 @@
+{
+"type": "FeatureCollection",
+"name": "roads_bas_id_35284",
+"crs": { "type": "name", "properties": { "name": "urn:ogc:def:crs:OGC:1.3:CRS84" } },
+"features": [
+{ "type": "Feature", "properties": { "ALWNC_DE": "20100423", "RDS_MAN_NO": 203, "MVM_RES_CD": "90", "RN": "신갈마로", "RN_CD": "3166037", "ROAD_BT": 23.0, "ROAD_LT": 263.0, "SIG_CD": "30170", "WDR_RD_CD": "3", "RDS_DPN_SE": "1", "BAS_ID": "35284", "ROAD_ID": "203_30170", "RN_IDX": "신갈마로_0" }, "geometry": { "type": "LineString", "coordinates": [ [ 127.367587660778497, 36.335162282951281 ], [ 127.367788353356488, 36.335199256809574 ], [ 127.368889689158976, 36.33528670549159 ], [ 127.369459336515419, 36.33522981106865 ] ] } }
+]
+}

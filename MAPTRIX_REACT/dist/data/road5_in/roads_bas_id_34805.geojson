@@ -1,0 +1,8 @@
+{
+"type": "FeatureCollection",
+"name": "roads_bas_id_34805",
+"crs": { "type": "name", "properties": { "name": "urn:ogc:def:crs:OGC:1.3:CRS84" } },
+"features": [
+{ "type": "Feature", "properties": { "ALWNC_DE": "20100226", "RDS_MAN_NO": 579, "MVM_RES_CD": "90", "RN": "어덕마을로", "RN_CD": "3165030", "ROAD_BT": 26.0, "ROAD_LT": 214.0, "SIG_CD": "30140", "WDR_RD_CD": "3", "RDS_DPN_SE": "1", "BAS_ID": "34805", "ROAD_ID": "579_30140", "RN_IDX": "어덕마을로_0" }, "geometry": { "type": "LineString", "coordinates": [ [ 127.405828951152827, 36.339266229446096 ], [ 127.405341301555751, 36.339661464041924 ], [ 127.405251996824731, 36.339649618012231 ], [ 127.404883454540226, 36.338723937482918 ], [ 127.404901716368528, 36.338658072434406 ], [ 127.405154112554271, 36.338501786489772 ] ] } }
+]
+}

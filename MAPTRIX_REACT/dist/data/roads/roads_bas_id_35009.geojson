@@ -1,0 +1,13 @@
+{
+"type": "FeatureCollection",
+"name": "roads_bas_id_35009",
+"crs": { "type": "name", "properties": { "name": "urn:ogc:def:crs:OGC:1.3:CRS84" } },
+"features": [
+{ "type": "Feature", "properties": { "ALWNC_DE": "20100226", "MVM_RES_CD": "90", "RN": "산성로", "ROAD_BT": 21.0, "ROAD_LT": 1610.0, "SIG_CD": "30140", "WDR_RD_CD": "3", "BAS_ID": "35009" }, "geometry": { "type": "LineString", "coordinates": [ [ 127.396654168399706, 36.308852943251544 ], [ 127.397160388442444, 36.309145528864107 ], [ 127.39914854761146, 36.310314980972059 ] ] } },
+{ "type": "Feature", "properties": { "ALWNC_DE": "20100226", "MVM_RES_CD": "90", "RN": "당디로6번길", "ROAD_BT": 11.0, "ROAD_LT": 708.0, "SIG_CD": "30140", "WDR_RD_CD": "3", "BAS_ID": "35009" }, "geometry": { "type": "LineString", "coordinates": [ [ 127.398084023201704, 36.307271069822619 ], [ 127.398084025961381, 36.307271071467241 ], [ 127.398215761928341, 36.307349586307772 ], [ 127.398538701716475, 36.307539455129017 ], [ 127.398861419700367, 36.307729188628493 ], [ 127.399695001576845, 36.308219276456057 ], [ 127.400557761263812, 36.308726507783092 ] ] } },
+{ "type": "Feature", "properties": { "ALWNC_DE": "20100226", "MVM_RES_CD": "90", "RN": "보문산로161번길", "ROAD_BT": 8.0, "ROAD_LT": 408.0, "SIG_CD": "30140", "WDR_RD_CD": "3", "BAS_ID": "35009" }, "geometry": { "type": "LineString", "coordinates": [ [ 127.398084029053749, 36.307271068269209 ], [ 127.398084025961381, 36.307271071467241 ], [ 127.397499241868573, 36.30791802574808 ] ] } },
+{ "type": "Feature", "properties": { "ALWNC_DE": "20100226", "MVM_RES_CD": "90", "RN": "보문산로171번길", "ROAD_BT": 8.0, "ROAD_LT": 231.0, "SIG_CD": "30140", "WDR_RD_CD": "3", "BAS_ID": "35009" }, "geometry": { "type": "LineString", "coordinates": [ [ 127.398861421834809, 36.307729186278848 ], [ 127.398861419700367, 36.307729188628493 ] ] } },
+{ "type": "Feature", "properties": { "ALWNC_DE": "20100226", "MVM_RES_CD": "90", "RN": "보문산로177번길", "ROAD_BT": 8.0, "ROAD_LT": 97.0, "SIG_CD": "30140", "WDR_RD_CD": "3", "BAS_ID": "35009" }, "geometry": { "type": "LineString", "coordinates": [ [ 127.399695004570248, 36.308219272634148 ], [ 127.399695001576845, 36.308219276456057 ] ] } },
+{ "type": "Feature", "properties": { "ALWNC_DE": "20100323", "MVM_RES_CD": "90", "RN": "보문산로177번안길", "ROAD_BT": 8.0, "ROAD_LT": 98.0, "SIG_CD": "30140", "WDR_RD_CD": "3", "BAS_ID": "35009" }, "geometry": { "type": "LineString", "coordinates": [ [ 127.39853870361847, 36.307539451193136 ], [ 127.398538701716475, 36.307539455129017 ] ] } }
+]
+}

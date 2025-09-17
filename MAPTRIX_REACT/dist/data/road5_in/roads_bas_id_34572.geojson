@@ -1,0 +1,10 @@
+{
+"type": "FeatureCollection",
+"name": "roads_bas_id_34572",
+"crs": { "type": "name", "properties": { "name": "urn:ogc:def:crs:OGC:1.3:CRS84" } },
+"features": [
+{ "type": "Feature", "properties": { "ALWNC_DE": "20100108", "RDS_MAN_NO": 333, "MVM_RES_CD": "90", "RN": "동서대로1652번길", "RN_CD": "4292205", "ROAD_BT": 4.0, "ROAD_LT": 188.0, "SIG_CD": "30110", "WDR_RD_CD": "3", "RDS_DPN_SE": "0", "BAS_ID": "34572", "ROAD_ID": "333_30110", "RN_IDX": "동서대로1652번길_0" }, "geometry": { "type": "LineString", "coordinates": [ [ 127.433510372830298, 36.347980912369046 ], [ 127.433896707410298, 36.347175439539654 ] ] } },
+{ "type": "Feature", "properties": { "ALWNC_DE": "20100108", "RDS_MAN_NO": 334, "MVM_RES_CD": "90", "RN": "동서대로1668번길", "RN_CD": "4292207", "ROAD_BT": 4.0, "ROAD_LT": 243.0, "SIG_CD": "30110", "WDR_RD_CD": "3", "RDS_DPN_SE": "0", "BAS_ID": "34572", "ROAD_ID": "334_30110", "RN_IDX": "동서대로1668번길_0" }, "geometry": { "type": "LineString", "coordinates": [ [ 127.435159718546188, 36.348562120940386 ], [ 127.435155202350188, 36.348167570294947 ], [ 127.435128222611937, 36.347607268338223 ] ] } },
+{ "type": "Feature", "properties": { "ALWNC_DE": "20100108", "RDS_MAN_NO": 336, "MVM_RES_CD": "90", "RN": "동서대로1678번길", "RN_CD": "4292208", "ROAD_BT": 4.0, "ROAD_LT": 473.0, "SIG_CD": "30110", "WDR_RD_CD": "3", "RDS_DPN_SE": "0", "BAS_ID": "34572", "ROAD_ID": "336_30110", "RN_IDX": "동서대로1678번길_0" }, "geometry": { "type": "LineString", "coordinates": [ [ 127.436154530224798, 36.348912674370204 ], [ 127.436539049149715, 36.348173399534836 ], [ 127.436552569541306, 36.348106690979158 ], [ 127.436552569545526, 36.34810669095836 ] ] } }
+]
+}

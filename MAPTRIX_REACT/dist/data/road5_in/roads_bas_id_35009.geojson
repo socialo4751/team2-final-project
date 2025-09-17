@@ -1,0 +1,8 @@
+{
+"type": "FeatureCollection",
+"name": "roads_bas_id_35009",
+"crs": { "type": "name", "properties": { "name": "urn:ogc:def:crs:OGC:1.3:CRS84" } },
+"features": [
+{ "type": "Feature", "properties": { "ALWNC_DE": "20100226", "RDS_MAN_NO": 647, "MVM_RES_CD": "90", "RN": "산성로", "RN_CD": "3165021", "ROAD_BT": 21.0, "ROAD_LT": 1610.0, "SIG_CD": "30140", "WDR_RD_CD": "3", "RDS_DPN_SE": "0", "BAS_ID": "35009", "ROAD_ID": "647_30140", "RN_IDX": "산성로_0" }, "geometry": { "type": "LineString", "coordinates": [ [ 127.396654168399692, 36.308852943251544 ], [ 127.397160388442444, 36.3091455288641 ], [ 127.399148547611446, 36.310314980972109 ] ] } }
+]
+}

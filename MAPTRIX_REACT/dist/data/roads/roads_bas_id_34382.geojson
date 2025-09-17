@@ -1,0 +1,11 @@
+{
+"type": "FeatureCollection",
+"name": "roads_bas_id_34382",
+"crs": { "type": "name", "properties": { "name": "urn:ogc:def:crs:OGC:1.3:CRS84" } },
+"features": [
+{ "type": "Feature", "properties": { "ALWNC_DE": "20100420", "MVM_RES_CD": "90", "RN": "중리서로", "ROAD_BT": 20.0, "ROAD_LT": 1642.0, "SIG_CD": "30230", "WDR_RD_CD": "3", "BAS_ID": "34382" }, "geometry": { "type": "LineString", "coordinates": [ [ 127.423895630716274, 36.370298427074978 ], [ 127.423895631840793, 36.370298431994563 ], [ 127.424246257817927, 36.371832324925663 ], [ 127.42440034368704, 36.373141067658111 ] ] } },
+{ "type": "Feature", "properties": { "ALWNC_DE": "20100420", "MVM_RES_CD": "90", "RN": "계족로663번길", "ROAD_BT": 14.0, "ROAD_LT": 361.0, "SIG_CD": "30230", "WDR_RD_CD": "3", "BAS_ID": "34382" }, "geometry": { "type": "LineString", "coordinates": [ [ 127.426648021175509, 36.372059096521539 ], [ 127.426610563479855, 36.372193872260986 ], [ 127.426351273274435, 36.373097802390426 ] ] } },
+{ "type": "Feature", "properties": { "ALWNC_DE": "20100420", "MVM_RES_CD": "99", "RN": "계족로663번길", "ROAD_BT": 21.668, "ROAD_LT": 454.0, "SIG_CD": "30230", "WDR_RD_CD": "3", "BAS_ID": "34382" }, "geometry": { "type": "LineString", "coordinates": [ [ 127.427078057507416, 36.370552566969586 ], [ 127.427073353942021, 36.370552187288339 ], [ 127.423895631840793, 36.370298431994563 ] ] } },
+{ "type": "Feature", "properties": { "ALWNC_DE": "20100420", "MVM_RES_CD": "99", "RN": "계족로663번길", "ROAD_BT": 11.947, "ROAD_LT": 0.0, "SIG_CD": "30230", "WDR_RD_CD": "3", "BAS_ID": "34382" }, "geometry": { "type": "LineString", "coordinates": [ [ 127.42707805960255, 36.370552562834263 ], [ 127.427078059644273, 36.370552562686697 ] ] } }
+]
+}

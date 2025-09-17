@@ -1,0 +1,512 @@
+/* =======================
+   기본 스타일 초기화
+   ======================= */
+body, html {
+    margin: 0;
+    padding: 0;
+    font-family: 'Pretendard Variable', Pretendard, sans-serif;
+    height: 100%;
+    overflow: hidden;
+}
+
+a {
+    text-decoration: none;
+    color: inherit;
+}
+
+ul {
+    list-style: none;
+    padding: 0;
+}
+
+ul.dong-list, ul.subcategory-list {
+    margin-left: -10px;
+    margin-right: 10px;
+}
+
+.container {
+    position: absolute;
+    top: 0;
+    left: 0;
+    z-index: 0;
+    width: 100%;
+    height: 100%;
+}
+
+/* =======================
+   사이드바 전체 배경 흰색
+   ======================= */
+.sidebar {
+    position: absolute;
+    top: 125px;
+    left: 0;
+    z-index: 1;
+    height: calc(100% - 125px);
+    background-color: #ffffff;
+    width: 380px;
+    padding: 20px;
+    box-sizing: border-box;
+    border-right: 1px solid #e0e0e0;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.05);
+    display: flex;
+    flex-direction: column;
+    color: #0a3d62; /* 기본 텍스트 색상 */
+}
+
+.sidebar-header {
+    display: flex;
+    align-items: center;
+    margin-bottom: 20px;
+    padding-bottom: 15px;
+    border-bottom: 2px solid rgba(10, 61, 98, 0.2);
+}
+
+.sidebar-header h2 {
+    margin: 0;
+    font-size: 24px;
+    font-weight: 600;
+    color: #0a3d62;
+}
+
+/* 검색창 */
+.search-box {
+    display: flex;
+    margin-bottom: 20px;
+}
+
+.search-box input {
+    flex-grow: 1;
+    padding: 10px;
+    border: 1px solid #ccc;
+    border-radius: 5px 0 0 5px;
+    font-size: 14px;
+    background-color: rgba(4, 26, 47, 0.05);
+    color: #0a3d62;
+}
+
+.search-box input::placeholder {
+    color: rgba(10, 61, 98, 0.5);
+}
+
+.search-box button {
+    background-color: #0a3d62;
+    color: #fff;
+    border: none;
+    padding: 10px 15px;
+    border-radius: 0 5px 5px 0;
+    cursor: pointer;
+    font-size: 16px;
+    transition: background 0.2s;
+}
+
+.search-box button:hover {
+    background-color: #084060;
+}
+
+.search-box button .fa-search {
+    font-size: 18px;
+}
+
+/* 옵션 리스트 & 스크롤바 */
+.options-section {
+    flex-grow: 1;
+    overflow-y: auto;
+    padding-right: 7px;
+    box-sizing: content-box;
+}
+
+.options-section::-webkit-scrollbar {
+    width: 8px;
+    background: transparent;
+}
+
+.options-section::-webkit-scrollbar-thumb {
+    background-color: rgba(10, 61, 98, 0.3);
+    border-radius: 4px;
+}
+
+.options-section::-webkit-scrollbar-thumb:hover {
+    background-color: rgba(10, 61, 98, 0.5);
+}
+
+/* 섹션 제목 */
+.location-options h3,
+.business-type-options h3,
+.year-section h3 {
+    color: #305178;
+    margin-top: 0;
+    margin-bottom: 12px;
+    font-size: 16px;
+    font-weight: bold;
+}
+
+/* 리스트 아이템 기본 */
+.location-options ul li a,
+.business-type-options ul li a,
+.year-section ul li a {
+    display: block;
+    padding: 10px 15px;
+    margin-bottom: 8px;
+    border: 1px solid #e0e0e0;
+    border-radius: 5px;
+    background-color: #f8f9fa;
+    font-size: 14px;
+    color: #0a3d62;
+    transition: all 0.2s ease-in-out;
+}
+
+/* 공통 hover 스타일 */
+.location-options ul li a:hover,
+.business-type-options ul li a:hover,
+.year-section ul li a:hover {
+    background-color: #e0f0ff;
+}
+
+/* 공통 active 스타일 */
+.location-options ul li a.active,
+.business-type-options ul li a.active,
+.year-section ul li a.active {
+    background-color: #0a3d62;
+    color: #ffffff;
+    font-weight: 600;
+}
+
+/* 공통 active+hover 스타일 */
+.location-options ul li a.active:hover,
+.business-type-options ul li a.active:hover,
+.year-section ul li a.active:hover {
+    background-color: #0a3d62;
+}
+
+/* 하위 카테고리 (중분류) */
+.subcategory-list {
+    margin-top: 5px;
+    padding-left: 15px;
+}
+
+/* 메인 콘텐츠 */
+.main-content {
+    flex-grow: 1;
+    display: flex;
+    height: 100%;
+    flex-direction: column;
+    position: relative;
+}
+
+.map-area, #vmap {
+    flex-grow: 1;
+    width: 100%;
+    height: 100%;
+    background-color: #e9ecef;
+}
+
+/* 하단 버튼 */
+.bottom-buttons {
+    padding-top: 15px;
+    border-top: 1px solid #e0e0e0;
+}
+
+.bottom-buttons button {
+    border: none;
+    padding: 14px 20px;
+    border-radius: 5px;
+    cursor: pointer;
+    font-size: 16px;
+    font-weight: bold;
+    width: 100%;
+    box-sizing: border-box;
+    margin-top: 10px;
+    transition: background 0.2s;
+}
+
+.bottom-buttons .btn-submit {
+    background: #0a3d62;
+    color: #fff;
+}
+
+.bottom-buttons .btn-submit:hover {
+    background: #084060;
+}
+
+.bottom-buttons .btn-reset {
+    background: #f0f0f0;
+    color: #0a3d62;
+}
+
+.bottom-buttons .btn-reset:hover {
+    background: #e0e0e0;
+}
+
+/* 리포트 사이드바 */
+.report-sidebar {
+    background-color: white;
+    width: 0;
+    padding: 0;
+    overflow: hidden;
+    border-left: 1px solid #e0e0e0;
+    display: flex;
+    flex-direction: column;
+    flex-shrink: 0;
+    transition: all 0.4s ease-in-out;
+}
+
+.report-sidebar.active {
+    width: 450px;
+    padding: 20px;
+}
+
+.report-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding-bottom: 15px;
+    margin-bottom: 20px;
+    border-bottom: 2px solid #333;
+}
+
+.report-header h3 {
+    margin: 0;
+    font-size: 20px;
+}
+
+.close-button {
+    background: none;
+    border: none;
+    font-size: 28px;
+    font-weight: bold;
+    cursor: pointer;
+    color: #888;
+}
+
+.report-body {
+    flex-grow: 1;
+    overflow-y: auto;
+}
+
+.report-section {
+    margin-bottom: 25px;
+}
+
+.report-section h4 {
+    font-size: 16px;
+    color: #19a538;
+    margin: 0 0 10px 0;
+    border-left: 4px solid #19a538;
+    padding-left: 8px;
+}
+
+.summary-list li {
+    display: flex;
+    justify-content: space-between;
+    padding: 8px 0;
+    font-size: 14px;
+    border-bottom: 1px dashed #eee;
+}
+
+.summary-list li .label {
+    color: #666;
+}
+
+.summary-list li .value {
+    font-weight: bold;
+    color: #333;
+}
+
+.report-footer {
+    padding-top: 15px;
+    border-top: 1px solid #e0e0e0;
+    display: flex;
+    gap: 10px;
+}
+
+.report-footer button {
+    flex-grow: 1;
+    padding: 12px;
+    border-radius: 5px;
+    border: none;
+    font-size: 16px;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+/* 지도위 차트 강조 */
+.chart-highlight {
+    box-shadow: 0 0 15px 5px rgba(25, 165, 56, 0.8) !important;
+    border-radius: 5px;
+    transition: box-shadow 0.2s ease-in-out;
+}
+
+/* AI 분석 */
+.ai-section {
+    margin-top: 20px;
+}
+
+.ai-controls {
+    text-align: center;
+    margin-bottom: 15px;
+}
+
+.btn-ai-analyze {
+    background-color: #4A90E2;
+    color: white;
+    border: none;
+    padding: 10px 15px;
+    border-radius: 5px;
+    cursor: pointer;
+    font-weight: bold;
+    transition: background-color 0.3s;
+}
+
+.btn-ai-analyze:hover {
+    background-color: #357ABD;
+}
+
+.btn-ai-analyze:disabled {
+    background-color: #cccccc;
+    cursor: not-allowed;
+}
+
+#aiResultOutput {
+    word-wrap: break-word;
+    background-color: #f9f9f9;
+    border: 1px solid #eee;
+    padding: 15px;
+    border-radius: 5px;
+    font-size: 14px;
+    line-height: 1.6;
+    color: #333;
+    min-height: 100px;
+}
+
+.ai-result-table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 10px;
+    font-size: 14px;
+}
+
+.ai-result-table th,
+.ai-result-table td {
+    border: 1px solid #ddd;
+    padding: 8px;
+}
+
+.ai-result-table th {
+    background-color: #f2f2f2;
+    text-align: left;
+    width: 30%;
+}
+
+/* ===== 하위 카테고리(중분류) 링크 override ===== */
+.subcategory-list li {
+    position: relative;
+    margin-bottom: 10px;
+}
+
+.subcategory-list li a.sub-link {
+    display: block;
+    width: 100%;
+    height: 100%;
+    padding: 8px 15px;
+    box-sizing: border-box;
+    background: none !important;
+    color: #0a3d62 !important;
+    border-radius: 5px;
+    transition: background 0.2s, color 0.2s;
+}
+
+.subcategory-list li a.sub-link:hover {
+    background-color: #e0f0ff !important;
+}
+
+.subcategory-list li a.sub-link.active {
+    background-color: #0a3d62 !important;
+    color: #ffffff !important;
+}
+
+/* ===== 동 리스트 (Pill 모양, 3개 배치, 마진 제거) ===== */
+.dong-list {
+    margin-top: 5px;
+    padding-left: 15px;
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 5px; /* 추가: 동 리스트 아이템 사이 간격 */
+}
+
+.dong-list li {
+    margin: 0;
+}
+
+.dong-list li a {
+    text-align: center;
+}
+
+.dong-list li a.dong-link {
+    display: block;
+    width: 100%;
+    box-sizing: border-box;
+    padding: 8px 15px;
+    background-color: #f8f9fa;
+    border: 1px solid #e0e0e0;
+    border-radius: 999px;
+    color: #0a3d62;
+    text-decoration: none;
+    font-size: 14px;
+    transition: background 0.2s, color 0.2s;
+}
+
+.dong-list li a.dong-link:hover {
+    background-color: #e0f0ff;
+}
+
+.dong-list li a.dong-link.active {
+    background-color: #0a3d62;
+    color: #ffffff;
+    font-weight: 600;
+}
+
+/* map-area 는 position:relative 여야 합니다 */
+.map-area {
+    flex-grow: 1;
+    width: 100%;
+    height: 100%;
+}
+
+/* 로더 오버레이 */
+.map-loader {
+    position: absolute;
+    top: 0; left: 0;
+    width: 100%; height: 100%;
+    background: rgba(255,255,255,0.8);
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    z-index: 999;
+    opacity: 1;
+    transition: opacity 0.5s ease;
+}
+.map-loader.fade-out {
+    opacity: 0;
+}
+/* 스피너 원형 애니메이션 */
+.spinner {
+    border: 5px solid #f3f3f3;
+    border-top: 5px solid #0a3d62;
+    border-radius: 50%;
+    width: 40px;
+    height: 40px;
+    animation: spin 1s linear infinite;
+}
+
+@keyframes spin {
+    0%   { transform: rotate(0deg); }
+    100% { transform: rotate(360deg); }
+}
+
+/* 로더 텍스트 */
+.loader-text {
+    margin-top: 10px;
+    font-size: 14px;
+    color: #0a3d62;
+}

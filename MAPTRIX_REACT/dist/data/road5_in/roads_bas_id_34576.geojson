@@ -1,0 +1,11 @@
+{
+"type": "FeatureCollection",
+"name": "roads_bas_id_34576",
+"crs": { "type": "name", "properties": { "name": "urn:ogc:def:crs:OGC:1.3:CRS84" } },
+"features": [
+{ "type": "Feature", "properties": { "ALWNC_DE": "20100108", "RDS_MAN_NO": 990, "MVM_RES_CD": "90", "RN": "가양로", "RN_CD": "3164002", "ROAD_BT": 3.0, "ROAD_LT": 84.0, "SIG_CD": "30110", "WDR_RD_CD": "3", "RDS_DPN_SE": "1", "BAS_ID": "34576", "ROAD_ID": "990_30110", "RN_IDX": "가양로_0" }, "geometry": { "type": "LineString", "coordinates": [ [ 127.441166408354988, 36.347968570916002 ], [ 127.440646313309387, 36.347947638719603 ], [ 127.440229620160736, 36.347930866562351 ] ] } },
+{ "type": "Feature", "properties": { "ALWNC_DE": "20100108", "RDS_MAN_NO": 482, "MVM_RES_CD": "90", "RN": "가양로", "RN_CD": "3164002", "ROAD_BT": 3.0, "ROAD_LT": 40.0, "SIG_CD": "30110", "WDR_RD_CD": "3", "RDS_DPN_SE": "2", "BAS_ID": "34576", "ROAD_ID": "482_30110", "RN_IDX": "가양로_1" }, "geometry": { "type": "LineString", "coordinates": [ [ 127.440646313309387, 36.347947638719603 ], [ 127.440667529205243, 36.347587589569152 ] ] } },
+{ "type": "Feature", "properties": { "ALWNC_DE": "20100108", "RDS_MAN_NO": 177, "MVM_RES_CD": "90", "RN": "가양로123번길", "RN_CD": "4292007", "ROAD_BT": 4.0, "ROAD_LT": 541.0, "SIG_CD": "30110", "WDR_RD_CD": "3", "RDS_DPN_SE": "0", "BAS_ID": "34576", "ROAD_ID": "177_30110", "RN_IDX": "가양로123번길_0" }, "geometry": { "type": "LineString", "coordinates": [ [ 127.441096303035479, 36.347062570142462 ], [ 127.440446689328155, 36.346922104992125 ], [ 127.440364952873779, 36.346915430156905 ], [ 127.440364952866091, 36.34691543015628 ] ] } },
+{ "type": "Feature", "properties": { "ALWNC_DE": "20100108", "RDS_MAN_NO": 323, "MVM_RES_CD": "90", "RN": "계족로382번길", "RN_CD": "4292029", "ROAD_BT": 4.0, "ROAD_LT": 797.0, "SIG_CD": "30110", "WDR_RD_CD": "3", "RDS_DPN_SE": "0", "BAS_ID": "34576", "ROAD_ID": "323_30110", "RN_IDX": "계족로382번길_0" }, "geometry": { "type": "LineString", "coordinates": [ [ 127.440460792742002, 36.346197767048011 ], [ 127.440544583142994, 36.346203361879788 ], [ 127.441620228451484, 36.346294424301291 ] ] } }
+]
+}

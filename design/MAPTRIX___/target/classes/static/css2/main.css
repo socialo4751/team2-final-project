@@ -1,0 +1,256 @@
+@charset "UTF-8";
+    .main{
+        width: 100%;
+    }
+    
+.main-img-slider.no-jump {
+    overflow: hidden;
+    position: relative;
+    width: 100%;
+    height: 606.6px;
+}
+
+.slide-track {
+    display: flex;
+    height: 100%;
+    width: calc(50% * 6); /* 총 이미지 6장 (원본 3 + 복제 3) */
+    animation: scrollLoop 30s linear infinite;
+    font-size: 0; /* ✅ 이거 반드시 넣어야 인라인 요소 간 줄바꿈 공백 제거됨 */
+	gap: 0;
+	font-size: 0;
+    margin: 0;
+    padding: 0;
+}
+
+.mimg {
+    flex-shrink: 0;
+    height: 100%;
+    object-fit: cover;
+	display: block; /* ✅ 인라인 이미지 공백 방지용 */
+
+}
+
+/* 애니메이션 이동 거리도 3장의 2배 (복제 포함 전체 길이)만큼 */
+@keyframes scrollLoop {
+    0%   { transform: translateX(0); }
+    100% { transform: translateX(-50%); } /* 6장의 절반만 이동하면 반복됨 */
+}
+
+    .menu-button-section {
+        width: 100%;
+        background-color: #F3F3E0;
+
+    }
+
+    .menu-button-section .menu-buttons {
+        width: 1200px;
+        margin: auto;
+        text-align: center;
+        display: grid;
+        grid-template-columns: repeat(3, 1fr);
+        justify-items: center;
+        padding: 50px;
+    }
+
+    .menu-button-section .menu-buttons > div{
+        width: 90%;
+        margin: 20px;
+        padding: 10px;
+        border-radius: 20px;
+        background-color: #fff;
+        box-shadow: 0 3px 8px -5px;
+        cursor : pointer
+    }
+
+    .menu-button-section .menu-buttons div div{
+        width: 180px;
+        margin: auto;
+        font-size: 15px;
+        font-weight: bold;
+    }
+
+    .menu-button-section .menu-buttons div .Mlogo{
+        height: 80px;
+        margin: auto;
+    }
+	
+	/* 채용공고 */
+	/* 채용공고 카드 스타일 */
+	.job-cards-container {
+	    margin-bottom: 40px;
+	}
+
+	.org-cards-container {
+	    display: flex;
+	    flex-wrap: wrap;
+	    gap: 20px;
+	    justify-content: center;
+	}
+
+	.org-card {
+	    width: calc(33.33% - 20px);
+	    min-width: 300px;
+	    border-radius: 10px;
+	    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+	    overflow: hidden;
+	    background-color: #fff;
+	    transition: transform 0.2s, box-shadow 0.2s;
+	    cursor: pointer;
+	    margin-bottom: 20px;
+	}
+
+	.org-card:hover {
+	    transform: translateY(-5px);
+	    box-shadow: 0 8px 16px rgba(0, 0, 0, 0.15);
+	}
+
+	/* 로고 영역 */
+
+	.org-card-logo img {
+	    max-height: 100%;
+	    max-width: 100%;
+	    object-fit: contain;
+	}
+
+	/* 로고 영역 높이 줄이기 */
+	.org-card-logo {
+	    height: 80px; /* 100px에서 80px로 줄임 */
+	    display: flex;
+	    align-items: center;
+	    justify-content: center;
+	    padding: 15px; /* 20px에서 15px로 줄임 */
+	    background-color: #fff;
+	    border-bottom: 1px solid #f0f0f0;
+	}
+
+	/* 정보 영역 패딩 줄이기 */
+	.org-card-info {
+	    padding: 15px; /* 20px에서 15px로 줄임 */
+	}
+
+/* 제목과 D-day 표시를 함께 배치하기 위한 컨테이너 */
+.org-name-container {
+    display: flex;
+    align-items: center;
+    margin-bottom: 8px;
+}
+
+/* 제목 스타일 조정 */
+.org-name {
+    font-size: 16px;
+    font-weight: 600;
+    color: #333;
+    margin-bottom: 0;
+    flex: 1;
+    overflow: hidden;
+    text-overflow: ellipsis;
+    white-space: nowrap;
+    margin-top: 0;
+}
+
+	/* 상세 정보 마진 줄이기 */
+	.org-detail {
+	    display: flex;
+	    flex-wrap: wrap;
+	    gap: 8px; /* 10px에서 8px로 줄임 */
+	    margin-bottom: 10px; /* 15px에서 10px로 줄임 */
+	}
+
+	.org-detail-item {
+	    font-size: 14px;
+	    color: #666;
+	    display: flex;
+	    align-items: center;
+	}
+
+	.org-detail-item i {
+	    margin-right: 5px;
+	    color: #888;
+	}
+
+/* D-day 표시 스타일 */
+.deadline-alert {
+    color: white;
+    padding: 2px 6px;
+    border-radius: 4px;
+    font-size: 12px;
+    font-weight: bold;
+    margin-right: 8px;
+    display: inline-block;
+    vertical-align: middle;
+}
+
+/* D-1 빨간색 */
+.deadline-d1 {
+    background-color: #FF6A67;
+}
+
+/* D-2 주황색으로 변경 */
+.deadline-d2 {
+    background-color: #FFAAA7;  /* 요청하신 색상으로 변경 */
+}
+
+/* 슬라이드 컨트롤러 스타일 */
+.slide-controllers {
+    display: flex;
+    justify-content: flex-end;
+    margin-bottom: 20px;
+    gap: 10px;
+}
+
+.slide-btn {
+    background-color: #f0f0f0;
+    border: none;
+    padding: 8px 15px;
+    border-radius: 20px;
+    cursor: pointer;
+    font-weight: 500;
+    transition: all 0.3s ease;
+}
+
+.slide-btn:hover {
+    background-color: #e0e0e0;
+}
+
+.slide-btn.active {
+    background-color: #007bff;
+    color: white;
+}
+
+/* 슬라이드 애니메이션 */
+/* wrapper 에 overflow:hidden */
+#cardsWrapper {
+  overflow: hidden;
+}
+
+.cards-inner {
+  display: flex;
+  width: 200%;
+  transition: transform 0.5s ease;
+}
+
+/* 각 페이지(50%) */
+.cards-inner > .job-cards-container {
+  flex: 0 0 50%;
+  box-sizing: border-box;
+  padding: 0 10px;
+}
+
+
+	/* 반응형 대응 */
+	@media (max-width: 992px) {
+	    .org-card {
+	        width: calc(50% - 20px);
+	    }
+	}
+
+	@media (max-width: 768px) {
+	    .org-card {
+	        width: 100%;
+	    }
+	}
+
+	.Mlogo {
+	filter: invert(50%) sepia(77%) saturate(287%) hue-rotate(173deg) brightness(92%) contrast(88%);
+	}
+	

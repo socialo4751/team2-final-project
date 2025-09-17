@@ -1,0 +1,9 @@
+{
+"type": "FeatureCollection",
+"name": "roads_bas_id_35349",
+"crs": { "type": "name", "properties": { "name": "urn:ogc:def:crs:OGC:1.3:CRS84" } },
+"features": [
+{ "type": "Feature", "properties": { "ALWNC_DE": "20110624", "RDS_MAN_NO": 1981, "MVM_RES_CD": "90", "RN": "도안북로", "RN_CD": "3166057", "ROAD_BT": 20.0, "ROAD_LT": 1633.0, "SIG_CD": "30170", "WDR_RD_CD": "2", "RDS_DPN_SE": "0", "BAS_ID": "35349", "ROAD_ID": "1981_30170", "RN_IDX": "도안북로_0" }, "geometry": { "type": "LineString", "coordinates": [ [ 127.338673133420315, 36.330126452272253 ], [ 127.338794140367369, 36.330126949269001 ] ] } },
+{ "type": "Feature", "properties": { "ALWNC_DE": "20110624", "RDS_MAN_NO": 1983, "MVM_RES_CD": "90", "RN": "도안북로", "RN_CD": "3166057", "ROAD_BT": 15.0, "ROAD_LT": 1633.0, "SIG_CD": "30200", "WDR_RD_CD": "2", "RDS_DPN_SE": "0", "BAS_ID": "35349", "ROAD_ID": "1983_30200", "RN_IDX": "도안북로_1" }, "geometry": { "type": "LineString", "coordinates": [ [ 127.335909011222739, 36.330138874129005 ], [ 127.336012420070162, 36.330139138410651 ], [ 127.336014528421458, 36.33013914419881 ], [ 127.336079368245166, 36.330139309752553 ], [ 127.336301193796231, 36.330139876267211 ], [ 127.336523019351034, 36.330140443271254 ], [ 127.336741084269505, 36.330140999372247 ] ] } }
+]
+}

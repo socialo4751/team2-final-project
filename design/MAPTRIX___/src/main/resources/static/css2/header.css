@@ -1,0 +1,400 @@
+@charset "UTF-8";
+
+.header {
+	width: 100%;
+	border-bottom: 1px solid #eee;
+	background-color: #fff;
+}
+
+.inner {
+	width: 1440px;
+	margin: 0 auto;
+	display: flex;
+	align-items: center;
+	justify-content: space-between;
+	padding: 16px 20px;
+}
+
+.logo img {
+	height: 42px;
+}
+
+.search-area {
+	flex: 1;
+	max-width: 500px;
+	margin: 0 20px;
+}
+
+.search-button {
+	width: 100%;
+	padding: 10px 16px;
+	border: 1px solid #ccc;
+	border-radius: 25px;
+	background-color: #fff;
+	font-size: 14px;
+	text-align: left;
+	color: #888;
+	cursor: pointer;
+	transition: all 0.2s ease;
+}
+
+.search-button:hover {
+	border-color: #36f;
+	color: #36f;
+}
+
+/* 로그인이전 */
+.auth-area {
+	margin-left: auto;
+	display: flex;
+	align-items: center;
+	gap: 20px;
+}
+
+.auth-area a {
+	text-decoration: none;
+	color: #333;
+	font-weight: 500;
+	font-size: 14px;
+	transition: color 0.2s ease;
+}
+
+.auth-area a:hover {
+	color: #36f;
+}
+/* 로그인이전 */
+
+/* 로그인이후 */
+.auth-area {
+	display: flex;
+	align-items: center;
+	gap: 16px;
+	font-size: 14px;
+}
+
+.auth-area a {
+	color: #333;
+	text-decoration: none;
+}
+
+.header-profile {
+	display: flex;
+	align-items: center;
+	gap: 8px;
+}
+
+.profile-img {
+	width: 32px;
+	height: 32px;
+	border-radius: 50%;
+	object-fit: cover;
+}
+
+.greeting .welcome {
+	color: #666;
+	font-size: 13px;
+}
+
+.greeting .username {
+	color: #000;
+	font-weight: bold;
+}
+/* 로그인이후 */
+.button-wrap button {
+	padding: 8px 16px;
+	background-color: #36f;
+	color: #fff;
+	font-size: 14px;
+	font-weight: 500;
+	border: none;
+	border-radius: 20px;
+	cursor: pointer;
+	transition: background-color 0.2s ease;
+}
+
+.button-wrap button:hover {
+	background-color: #145de6;
+}
+
+/* 공통 */
+.navigation {
+	width: 1440px;
+	display: flex;
+	position: relative;
+	background-color: #fff;
+	border-top: 1px solid #eee;
+	z-index: 10;
+	margin: 0 auto;
+	justify-content: space-between;
+}
+
+.navigation .btn_menu {
+	background: none;
+	border: none;
+	cursor: pointer;
+	padding: 16px 20px;
+	display: flex;
+	align-items: center;
+	gap: 6px;
+}
+
+.navigation .btn_menu img {
+	width: 20px;
+	height: 20px;
+	fill: #333;
+}
+
+.navigation .blind {
+	position: absolute;
+	width: 1px;
+	height: 1px;
+	overflow: hidden;
+	clip: rect(1px, 1px, 1px, 1px);
+}
+
+.wrap_gnb {
+	width: 100%;
+	display: flex;
+	flex-wrap: nowrap;
+	gap: 90px;
+	padding: 0 100px;
+	margin: 0 auto;
+}
+
+/* 상위 메뉴 */
+.major {
+	position: relative;
+}
+
+.depth1 {
+	display: block;
+	padding: 16px 0;
+	font-weight: 600;
+	color: #333;
+	text-decoration: none;
+	font-size: 15px;
+	position: relative;
+}
+
+.depth1:hover {
+	color: #36f;
+}
+
+/* 하위 메뉴 */
+.depth2 {
+	position: absolute;
+	top: 30px;
+	left: -20px;
+	min-width: 160px;
+	background-color: #fff;
+	border: 1px solid #eee;
+	border-radius: 6px;
+	box-shadow: 0 6px 20px rgba(0, 0, 0, 0.08);
+	padding: 10px 0;
+	display: none;
+	z-index: 100;
+}
+
+.major:hover .depth2 {
+	display: block;
+}
+
+.depth2 li {
+	list-style: none;
+}
+
+.depth2 a {
+	display: block;
+	padding: 10px 20px;
+	font-size: 14px;
+	color: #555;
+	text-decoration: none;
+	transition: background-color 0.2s;
+}
+
+.depth2 a:hover {
+	background-color: #f5f7fa;
+	color: #36f;
+}
+
+/* 풍선 태그 */
+.baloon.tag {
+	display: inline-block;
+	background-color: #ffedcc;
+	color: #cc7a00;
+	font-size: 11px;
+	padding: 2px 6px;
+	border-radius: 4px;
+	margin-right: 4px;
+	vertical-align: middle;
+}
+
+/* 패밀리 사이트 */
+.familysite {
+	position: absolute;
+	right: 20px;
+	top: 16px;
+}
+
+.familysite .item {
+	display: flex;
+	align-items: center;
+	font-size: 13px;
+	text-decoration: none;
+	color: #444;
+	gap: 8px;
+	padding: 4px 8px;
+	border-radius: 4px;
+	transition: background-color 0.2s;
+}
+
+.familysite .item:hover {
+	background-color: #f0f0f0;
+}
+
+.Allmenu {
+	position: absolute;
+	top: 0;
+	left: 0;
+	width: 100%;
+	height: 100%;
+	z-index: 999;
+	display: none;
+	font-family: 'Noto Sans KR', sans-serif;
+}
+
+.Allmenu .all-menu {
+	max-width: 1440px;
+	height: 350px;
+	margin: 0 auto;
+	background-color: #ffffff;
+	/* border-radius: 16px; */
+	box-shadow: 0 10px 30px rgba(0, 0, 0, 0.08);
+	padding: 40px;
+	display: flex;
+	flex-wrap: wrap;
+	gap: 80px;
+}
+
+.all-menu {
+	flex: 1 1 200px;
+	min-width: 200px;
+}
+
+.all-menu h2 {
+	font-size: 18px;
+	margin-bottom: 16px;
+	color: #111827;
+	border-left: 4px solid #3b82f6;
+	padding-left: 10px;
+}
+
+.all-menu ul {
+	list-style: none;
+	padding: 0;
+	margin: 0;
+}
+
+.all-menu li {
+	list-style: none;
+}
+
+.all-menu li .menuN {
+	font-size: 18px;
+	font-weight: bold;
+}
+
+.all-menu li ul li {
+	margin-top: 10px;
+}
+
+.all-menu li ul li a {
+	font-size: 14px;
+}
+
+.all-menu a {
+	text-decoration: none;
+	color: #374151;
+	transition: color 0.2s;
+}
+
+.all-menu a:hover {
+	color: #2563eb;
+}
+
+.close {
+	position: absolute;
+	top: 50px;
+	right: 50px;
+}
+
+.close img {
+	height: 12px;
+}
+
+/* 계산기 모달 CSS  */
+#calculatorModal {
+	display: none;
+	position: fixed;
+	inset: 0;
+	background: rgba(0, 0, 0, 0.6);
+	z-index: 99999;
+	/* display: flex; */
+	align-items: center;
+	justify-content: center;
+	padding: 20px;
+}
+
+/* 콘텐츠 박스 고정 크기 */
+.calculator-modal-content {
+	width: 1100px;
+	height: 800px;
+	max-width: none;
+	max-height: none;
+	border-radius: 8px;
+	background: #fff;
+	position: relative;
+	display: flex;
+	flex-direction: column;
+	/* overflow: visible; */
+	overflow: hidden;
+}
+
+#calculatorModalTitle {
+	display: block; /* 블록 레벨로 만들어서 너비 전체 차지 */
+	font-size: 1.25rem; /* h3 정도 크기 */
+	font-weight: 700; /* 볼드 */
+	margin: 0; /* 혹시 기본 마진이 있으면 제거 */
+}
+
+/* 헤더 */
+.calculator-modal-header {
+	display: flex;
+	align-items: center;
+	justify-content: center; /* 제목을 가로 중앙 정렬 */
+	background-color: #F3F3E0; /* 헤더 바탕색 지정 */
+	height: 50px; /* 필요에 따라 높이 조절 */
+	padding: 0 16px; /* 좌우 여백 */
+	position: relative; /* 닫기 버튼 위치용 */
+}
+
+/* 닫기 버튼(×)은 오른쪽 구석에 */
+.calculator-modal-close {
+	position: absolute;
+	right: 16px;
+	cursor: pointer;
+}
+
+/* 본문 */
+.calculator-modal-body {
+	flex: 1 1 auto;
+	/* padding: 20px;  필요에 따라 여백 추가 */
+	overflow: visible; /* 내부 스크롤 금지 */
+}
+
+/* iframe */
+.calculator-modal-body iframe {
+	width: 100%;
+	height: 100%;
+	border: none;
+}

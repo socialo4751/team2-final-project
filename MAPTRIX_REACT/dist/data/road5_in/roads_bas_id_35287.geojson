@@ -1,0 +1,9 @@
+{
+"type": "FeatureCollection",
+"name": "roads_bas_id_35287",
+"crs": { "type": "name", "properties": { "name": "urn:ogc:def:crs:OGC:1.3:CRS84" } },
+"features": [
+{ "type": "Feature", "properties": { "ALWNC_DE": "20100423", "RDS_MAN_NO": 1169, "MVM_RES_CD": "12", "RN": "갈마로", "RN_CD": "3166004", "ROAD_BT": 20.0, "ROAD_LT": 76.0, "SIG_CD": "30170", "WDR_RD_CD": "3", "RDS_DPN_SE": "1", "BAS_ID": "35287", "ROAD_ID": "1169_30170", "RN_IDX": "갈마로_0" }, "geometry": { "type": "LineString", "coordinates": [ [ 127.376465286473504, 36.338061438683496 ], [ 127.375856033610162, 36.337581998751375 ] ] } },
+{ "type": "Feature", "properties": { "ALWNC_DE": "20100423", "RDS_MAN_NO": 307, "MVM_RES_CD": "90", "RN": "도솔로279번길", "RN_CD": "4298260", "ROAD_BT": 6.0, "ROAD_LT": 733.0, "SIG_CD": "30170", "WDR_RD_CD": "3", "RDS_DPN_SE": "0", "BAS_ID": "35287", "ROAD_ID": "307_30170", "RN_IDX": "도솔로279번길_0" }, "geometry": { "type": "LineString", "coordinates": [ [ 127.376876770188645, 36.336731378438195 ], [ 127.376876766963875, 36.336731381175454 ], [ 127.375856033610162, 36.337581998751375 ], [ 127.37483058398162, 36.338436515337193 ], [ 127.375449721521818, 36.338921984445307 ] ] } }
+]
+}

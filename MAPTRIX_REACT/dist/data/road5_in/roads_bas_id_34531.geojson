@@ -1,0 +1,11 @@
+{
+"type": "FeatureCollection",
+"name": "roads_bas_id_34531",
+"crs": { "type": "name", "properties": { "name": "urn:ogc:def:crs:OGC:1.3:CRS84" } },
+"features": [
+{ "type": "Feature", "properties": { "ALWNC_DE": "20100108", "RDS_MAN_NO": 17, "MVM_RES_CD": "90", "RN": "동서대로1754번길", "RN_CD": "4292217", "ROAD_BT": 4.0, "ROAD_LT": 226.0, "SIG_CD": "30110", "WDR_RD_CD": "3", "RDS_DPN_SE": "0", "BAS_ID": "34531", "ROAD_ID": "17_30110", "RN_IDX": "동서대로1754번길_0" }, "geometry": { "type": "LineString", "coordinates": [ [ 127.447271468635023, 36.350814249676475 ], [ 127.44727146916108, 36.350814249480933 ], [ 127.447828305874808, 36.35060726376787 ] ] } },
+{ "type": "Feature", "properties": { "ALWNC_DE": "20100108", "RDS_MAN_NO": 16, "MVM_RES_CD": "90", "RN": "동서대로1770번길", "RN_CD": "4292219", "ROAD_BT": 4.0, "ROAD_LT": 299.0, "SIG_CD": "30110", "WDR_RD_CD": "3", "RDS_DPN_SE": "0", "BAS_ID": "34531", "ROAD_ID": "16_30110", "RN_IDX": "동서대로1770번길_0" }, "geometry": { "type": "LineString", "coordinates": [ [ 127.44799181757881, 36.352098921370398 ], [ 127.447991818108207, 36.352098921174615 ], [ 127.448603897083927, 36.351872566654173 ] ] } },
+{ "type": "Feature", "properties": { "ALWNC_DE": "20100108", "RDS_MAN_NO": 13, "MVM_RES_CD": "90", "RN": "동서대로1778번길", "RN_CD": "4292220", "ROAD_BT": 4.0, "ROAD_LT": 569.0, "SIG_CD": "30110", "WDR_RD_CD": "3", "RDS_DPN_SE": "0", "BAS_ID": "34531", "ROAD_ID": "13_30110", "RN_IDX": "동서대로1778번길_0" }, "geometry": { "type": "LineString", "coordinates": [ [ 127.448353052388072, 36.352735164115565 ], [ 127.448353052919174, 36.352735163919462 ], [ 127.449985690140977, 36.352132331425629 ], [ 127.450060674893166, 36.352100923700505 ] ] } },
+{ "type": "Feature", "properties": { "ALWNC_DE": "20100108", "RDS_MAN_NO": 15, "MVM_RES_CD": "90", "RN": "흥룡로65번길", "RN_CD": "4292608", "ROAD_BT": 4.0, "ROAD_LT": 463.0, "SIG_CD": "30110", "WDR_RD_CD": "3", "RDS_DPN_SE": "0", "BAS_ID": "34531", "ROAD_ID": "15_30110", "RN_IDX": "흥룡로65번길_0" }, "geometry": { "type": "LineString", "coordinates": [ [ 127.449329212477778, 36.350824921385581 ], [ 127.449254233329398, 36.350853255657597 ], [ 127.447632823851308, 36.351448205167962 ], [ 127.447632823322749, 36.351448205361898 ] ] } }
+]
+}

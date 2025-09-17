@@ -1,0 +1,11 @@
+{
+"type": "FeatureCollection",
+"name": "roads_bas_id_34826",
+"crs": { "type": "name", "properties": { "name": "urn:ogc:def:crs:OGC:1.3:CRS84" } },
+"features": [
+{ "type": "Feature", "properties": { "ALWNC_DE": "20110607", "RDS_MAN_NO": 1779, "MVM_RES_CD": "90", "RN": "목동로", "RN_CD": "3165046", "ROAD_BT": 6.0, "ROAD_LT": 88.0, "SIG_CD": "30140", "WDR_RD_CD": "3", "RDS_DPN_SE": "1", "BAS_ID": "34826", "ROAD_ID": "1779_30140", "RN_IDX": "목동로_0" }, "geometry": { "type": "LineString", "coordinates": [ [ 127.40958059638325, 36.332282447826039 ], [ 127.408975801708706, 36.33165813772667 ] ] } },
+{ "type": "Feature", "properties": { "ALWNC_DE": "20110607", "RDS_MAN_NO": 1522, "MVM_RES_CD": "90", "RN": "목동로", "RN_CD": "3165046", "ROAD_BT": 20.0, "ROAD_LT": 96.0, "SIG_CD": "30140", "WDR_RD_CD": "3", "RDS_DPN_SE": "1", "BAS_ID": "34826", "ROAD_ID": "1522_30140", "RN_IDX": "목동로_1" }, "geometry": { "type": "LineString", "coordinates": [ [ 127.408842003235677, 36.332845467655979 ], [ 127.408689773241136, 36.332577729715233 ], [ 127.408602870167002, 36.332394520403241 ], [ 127.408507217729337, 36.332192893855087 ], [ 127.40839910304085, 36.332064142254026 ] ] } },
+{ "type": "Feature", "properties": { "ALWNC_DE": "20110607", "RDS_MAN_NO": 1523, "MVM_RES_CD": "90", "RN": "목동로", "RN_CD": "3165046", "ROAD_BT": 20.0, "ROAD_LT": 93.0, "SIG_CD": "30140", "WDR_RD_CD": "3", "RDS_DPN_SE": "1", "BAS_ID": "34826", "ROAD_ID": "1523_30140", "RN_IDX": "목동로_2" }, "geometry": { "type": "LineString", "coordinates": [ [ 127.409219810448391, 36.332557481087996 ], [ 127.409115797469056, 36.332375776137908 ], [ 127.409091586566575, 36.332333485668038 ], [ 127.408677296128573, 36.331847328453414 ] ] } },
+{ "type": "Feature", "properties": { "ALWNC_DE": "20110607", "RDS_MAN_NO": 1524, "MVM_RES_CD": "90", "RN": "목동로", "RN_CD": "3165046", "ROAD_BT": 20.0, "ROAD_LT": 62.0, "SIG_CD": "30140", "WDR_RD_CD": "3", "RDS_DPN_SE": "1", "BAS_ID": "34826", "ROAD_ID": "1524_30140", "RN_IDX": "목동로_3" }, "geometry": { "type": "LineString", "coordinates": [ [ 127.409854187049532, 36.332097466480668 ], [ 127.409581805785223, 36.331586923377344 ] ] } }
+]
+}

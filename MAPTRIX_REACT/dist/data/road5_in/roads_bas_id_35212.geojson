@@ -1,0 +1,8 @@
+{
+"type": "FeatureCollection",
+"name": "roads_bas_id_35212",
+"crs": { "type": "name", "properties": { "name": "urn:ogc:def:crs:OGC:1.3:CRS84" } },
+"features": [
+{ "type": "Feature", "properties": { "ALWNC_DE": "20240418", "RDS_MAN_NO": 8500, "MVM_RES_CD": "01", "RN": "한밭지하도로", "RN_CD": "3354381", "ROAD_BT": 13.356, "ROAD_LT": 689.646, "SIG_CD": "30170", "WDR_RD_CD": "3", "RDS_DPN_SE": "0", "BAS_ID": "35212", "ROAD_ID": "8500_30170", "RN_IDX": "한밭지하도로_0" }, "geometry": { "type": "LineString", "coordinates": [ [ 127.375650817206576, 36.364871398826963 ], [ 127.37604283318629, 36.364808436134631 ], [ 127.376664318821625, 36.364805427489543 ] ] } }
+]
+}

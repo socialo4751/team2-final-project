@@ -1,0 +1,9 @@
+{
+"type": "FeatureCollection",
+"name": "roads_bas_id_34845",
+"crs": { "type": "name", "properties": { "name": "urn:ogc:def:crs:OGC:1.3:CRS84" } },
+"features": [
+{ "type": "Feature", "properties": { "ALWNC_DE": "20090714", "MVM_RES_CD": "90", "RN": "보문로", "ROAD_BT": 25.0, "ROAD_LT": 3550.0, "SIG_CD": "30140", "WDR_RD_CD": "2", "BAS_ID": "34845" }, "geometry": { "type": "LineString", "coordinates": [ [ 127.418873235800177, 36.332508023915821 ], [ 127.419158556846824, 36.33292793730962 ], [ 127.419365562198223, 36.333232580994576 ] ] } },
+{ "type": "Feature", "properties": { "ALWNC_DE": "20100226", "MVM_RES_CD": "90", "RN": "보문로346번길", "ROAD_BT": 6.0, "ROAD_LT": 218.0, "SIG_CD": "30140", "WDR_RD_CD": "3", "BAS_ID": "34845" }, "geometry": { "type": "LineString", "coordinates": [ [ 127.419158556846824, 36.33292793730962 ], [ 127.419158559027935, 36.332927935575626 ] ] } }
+]
+}

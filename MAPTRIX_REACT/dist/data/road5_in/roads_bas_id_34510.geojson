@@ -1,0 +1,10 @@
+{
+"type": "FeatureCollection",
+"name": "roads_bas_id_34510",
+"crs": { "type": "name", "properties": { "name": "urn:ogc:def:crs:OGC:1.3:CRS84" } },
+"features": [
+{ "type": "Feature", "properties": { "ALWNC_DE": "20100108", "RDS_MAN_NO": 1109, "MVM_RES_CD": "90", "RN": "충정로", "RN_CD": "3164026", "ROAD_BT": 3.0, "ROAD_LT": 68.0, "SIG_CD": "30110", "WDR_RD_CD": "3", "RDS_DPN_SE": "1", "BAS_ID": "34510", "ROAD_ID": "1109_30110", "RN_IDX": "충정로_0" }, "geometry": { "type": "LineString", "coordinates": [ [ 127.451637785224449, 36.344147857209308 ], [ 127.451255047583885, 36.344676625179012 ] ] } },
+{ "type": "Feature", "properties": { "ALWNC_DE": "20100108", "RDS_MAN_NO": 67, "MVM_RES_CD": "90", "RN": "우암로312번길", "RN_CD": "4292453", "ROAD_BT": 4.0, "ROAD_LT": 387.0, "SIG_CD": "30110", "WDR_RD_CD": "3", "RDS_DPN_SE": "0", "BAS_ID": "34510", "ROAD_ID": "67_30110", "RN_IDX": "우암로312번길_0" }, "geometry": { "type": "LineString", "coordinates": [ [ 127.451355186250737, 36.345359504728393 ], [ 127.451355186666646, 36.345359504144291 ], [ 127.451696836790546, 36.344879688850838 ], [ 127.452071334322568, 36.344353726109084 ] ] } },
+{ "type": "Feature", "properties": { "ALWNC_DE": "20100108", "RDS_MAN_NO": 73, "MVM_RES_CD": "90", "RN": "충정로130번길", "RN_CD": "4292518", "ROAD_BT": 4.0, "ROAD_LT": 463.0, "SIG_CD": "30110", "WDR_RD_CD": "3", "RDS_DPN_SE": "0", "BAS_ID": "34510", "ROAD_ID": "73_30110", "RN_IDX": "충정로130번길_0" }, "geometry": { "type": "LineString", "coordinates": [ [ 127.450168966787828, 36.344164375533651 ], [ 127.450200872041322, 36.344192056116562 ], [ 127.451255047583885, 36.344676625179012 ], [ 127.451696836790546, 36.344879688850838 ], [ 127.453229406983354, 36.345584133304911 ] ] } }
+]
+}
