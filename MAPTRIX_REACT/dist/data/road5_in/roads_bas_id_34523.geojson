@@ -1,8 +1,0 @@
-{
-"type": "FeatureCollection",
-"name": "roads_bas_id_34523",
-"crs": { "type": "name", "properties": { "name": "urn:ogc:def:crs:OGC:1.3:CRS84" } },
-"features": [
-{ "type": "Feature", "properties": { "ALWNC_DE": "20100108", "RDS_MAN_NO": 664, "MVM_RES_CD": "90", "RN": "용운로205번길", "RN_CD": "4292437", "ROAD_BT": 4.0, "ROAD_LT": 535.0, "SIG_CD": "30110", "WDR_RD_CD": "3", "RDS_DPN_SE": "0", "BAS_ID": "34523", "ROAD_ID": "664_30110", "RN_IDX": "용운로205번길_0" }, "geometry": { "type": "LineString", "coordinates": [ [ 127.464929220736124, 36.326741053747895 ], [ 127.465384902308131, 36.327484147142684 ], [ 127.465664415500981, 36.327941856265461 ], [ 127.465771831178969, 36.328053779975697 ] ] } }
-]
-}

@@ -1,9 +1,0 @@
-{
-"type": "FeatureCollection",
-"name": "roads_bas_id_35351",
-"crs": { "type": "name", "properties": { "name": "urn:ogc:def:crs:OGC:1.3:CRS84" } },
-"features": [
-{ "type": "Feature", "properties": { "ALWNC_DE": "20231211", "RDS_MAN_NO": 8413, "MVM_RES_CD": "01", "RN": "산책로", "RN_CD": "3354233", "ROAD_BT": 2.0, "ROAD_LT": 2527.283, "SIG_CD": "30170", "WDR_RD_CD": "3", "RDS_DPN_SE": "0", "BAS_ID": "35351", "ROAD_ID": "8413_30170", "RN_IDX": "산책로_0" }, "geometry": { "type": "LineString", "coordinates": [ [ 127.341190339442633, 36.328044994037768 ], [ 127.341192092825096, 36.328237838652555 ], [ 127.341208744944595, 36.328267577483359 ] ] } },
-{ "type": "Feature", "properties": { "ALWNC_DE": "20111021", "RDS_MAN_NO": 1984, "MVM_RES_CD": "90", "RN": "도안북로118번길", "RN_CD": "4709102", "ROAD_BT": 8.0, "ROAD_LT": 425.585, "SIG_CD": "30170", "WDR_RD_CD": "3", "RDS_DPN_SE": "0", "BAS_ID": "35351", "ROAD_ID": "1984_30170", "RN_IDX": "도안북로118번길_0" }, "geometry": { "type": "LineString", "coordinates": [ [ 127.341660898790167, 36.330138747841062 ], [ 127.3416471616829, 36.328266432516941 ], [ 127.34120872563652, 36.328267679418374 ], [ 127.341212505621129, 36.329875786776668 ] ] } }
-]
-}

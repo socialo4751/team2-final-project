@@ -1,8 +1,0 @@
-{
-"type": "FeatureCollection",
-"name": "roads_bas_id_35283",
-"crs": { "type": "name", "properties": { "name": "urn:ogc:def:crs:OGC:1.3:CRS84" } },
-"features": [
-{ "type": "Feature", "properties": { "ALWNC_DE": "20090714", "RDS_MAN_NO": 102, "MVM_RES_CD": "12", "RN": "대덕대로", "RN_CD": "2010001", "ROAD_BT": 55.0, "ROAD_LT": 8100.0, "SIG_CD": "30170", "WDR_RD_CD": "2", "RDS_DPN_SE": "1", "BAS_ID": "35283", "ROAD_ID": "102_30170", "RN_IDX": "대덕대로_0" }, "geometry": { "type": "LineString", "coordinates": [ [ 127.373621030702949, 36.339986046555666 ], [ 127.37340619671491, 36.340046734144444 ], [ 127.37277513538659, 36.340606935319876 ] ] } }
-]
-}

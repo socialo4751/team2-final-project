@@ -1,8 +1,0 @@
-{
-"type": "FeatureCollection",
-"name": "roads_bas_id_34847",
-"crs": { "type": "name", "properties": { "name": "urn:ogc:def:crs:OGC:1.3:CRS84" } },
-"features": [
-{ "type": "Feature", "properties": { "ALWNC_DE": "20100226", "RDS_MAN_NO": 848, "MVM_RES_CD": "90", "RN": "선화로67번길", "RN_CD": "4295464", "ROAD_BT": 8.0, "ROAD_LT": 429.0, "SIG_CD": "30140", "WDR_RD_CD": "3", "RDS_DPN_SE": "0", "BAS_ID": "34847", "ROAD_ID": "848_30140", "RN_IDX": "선화로67번길_0" }, "geometry": { "type": "LineString", "coordinates": [ [ 127.41513597080197, 36.331558546131141 ], [ 127.415030668739817, 36.331824767478913 ] ] } }
-]
-}

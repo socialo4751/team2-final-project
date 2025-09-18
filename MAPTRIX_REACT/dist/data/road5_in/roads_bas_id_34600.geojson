@@ -1,8 +1,0 @@
-{
-"type": "FeatureCollection",
-"name": "roads_bas_id_34600",
-"crs": { "type": "name", "properties": { "name": "urn:ogc:def:crs:OGC:1.3:CRS84" } },
-"features": [
-{ "type": "Feature", "properties": { "ALWNC_DE": "20020122", "RDS_MAN_NO": 1631, "MVM_RES_CD": "90", "RN": "대성1길", "RN_CD": "4292112", "ROAD_BT": 3.0, "ROAD_LT": 280.0, "SIG_CD": "30110", "WDR_RD_CD": "3", "RDS_DPN_SE": "0", "BAS_ID": "34600", "ROAD_ID": "1631_30110", "RN_IDX": "대성1길_0" }, "geometry": { "type": "LineString", "coordinates": [ [ 127.439023996437385, 36.338295296230065 ], [ 127.438826074981165, 36.338574085192469 ], [ 127.438736594790157, 36.338706884358167 ], [ 127.440534579388014, 36.339539280705964 ], [ 127.440812827667898, 36.339109473319027 ] ] } }
-]
-}

@@ -1,8 +1,0 @@
-{
-"type": "FeatureCollection",
-"name": "roads_bas_id_34939",
-"crs": { "type": "name", "properties": { "name": "urn:ogc:def:crs:OGC:1.3:CRS84" } },
-"features": [
-{ "type": "Feature", "properties": { "ALWNC_DE": "20090714", "RDS_MAN_NO": 1375, "MVM_RES_CD": "90", "RN": "보문로", "RN_CD": "3164032", "ROAD_BT": 25.0, "ROAD_LT": 3550.0, "SIG_CD": "30140", "WDR_RD_CD": "2", "RDS_DPN_SE": "1", "BAS_ID": "34939", "ROAD_ID": "1375_30140", "RN_IDX": "보문로_0" }, "geometry": { "type": "LineString", "coordinates": [ [ 127.422216979449018, 36.325279979066821 ], [ 127.421282826686081, 36.324952290828492 ], [ 127.420676890815628, 36.324739740281686 ] ] } }
-]
-}

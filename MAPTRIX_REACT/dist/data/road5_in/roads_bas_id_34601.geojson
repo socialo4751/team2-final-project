@@ -1,8 +1,0 @@
-{
-"type": "FeatureCollection",
-"name": "roads_bas_id_34601",
-"crs": { "type": "name", "properties": { "name": "urn:ogc:def:crs:OGC:1.3:CRS84" } },
-"features": [
-{ "type": "Feature", "properties": { "ALWNC_DE": "20020122", "RDS_MAN_NO": 1634, "MVM_RES_CD": "90", "RN": "대성2길", "RN_CD": "4292113", "ROAD_BT": 3.0, "ROAD_LT": 487.0, "SIG_CD": "30110", "WDR_RD_CD": "3", "RDS_DPN_SE": "0", "BAS_ID": "34601", "ROAD_ID": "1634_30110", "RN_IDX": "대성2길_0" }, "geometry": { "type": "MultiLineString", "coordinates": [ [ [ 127.438669524515333, 36.338133959375469 ], [ 127.438690332628923, 36.338105750878199 ] ], [ [ 127.439075236501182, 36.337716162265764 ], [ 127.441114371370816, 36.338651300902576 ] ] ] } }
-]
-}

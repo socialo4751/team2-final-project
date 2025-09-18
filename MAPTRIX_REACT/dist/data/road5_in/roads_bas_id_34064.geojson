@@ -1,8 +1,0 @@
-{
-"type": "FeatureCollection",
-"name": "roads_bas_id_34064",
-"crs": { "type": "name", "properties": { "name": "urn:ogc:def:crs:OGC:1.3:CRS84" } },
-"features": [
-{ "type": "Feature", "properties": { "ALWNC_DE": "20100331", "RDS_MAN_NO": 23, "MVM_RES_CD": "90", "RN": "반석로", "RN_CD": "3167026", "ROAD_BT": 20.0, "ROAD_LT": 1849.0, "SIG_CD": "30200", "WDR_RD_CD": "3", "RDS_DPN_SE": "0", "BAS_ID": "34064", "ROAD_ID": "23_30200", "RN_IDX": "반석로_0" }, "geometry": { "type": "MultiLineString", "coordinates": [ [ [ 127.304750112863303, 36.390088532085912 ], [ 127.304546323278231, 36.390031601136002 ], [ 127.304346908748414, 36.389975899954614 ] ], [ [ 127.296049839044542, 36.387966224096921 ], [ 127.295164788547098, 36.388017926173731 ], [ 127.295066940401298, 36.388023636231161 ] ] ] } }
-]
-}

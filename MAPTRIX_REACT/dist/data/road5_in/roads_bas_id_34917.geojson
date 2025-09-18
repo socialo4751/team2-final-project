@@ -1,9 +1,0 @@
-{
-"type": "FeatureCollection",
-"name": "roads_bas_id_34917",
-"crs": { "type": "name", "properties": { "name": "urn:ogc:def:crs:OGC:1.3:CRS84" } },
-"features": [
-{ "type": "Feature", "properties": { "ALWNC_DE": "20100226", "RDS_MAN_NO": 213, "MVM_RES_CD": "90", "RN": "보문로230번길", "RN_CD": "4295355", "ROAD_BT": 7.0, "ROAD_LT": 424.0, "SIG_CD": "30140", "WDR_RD_CD": "3", "RDS_DPN_SE": "0", "BAS_ID": "34917", "ROAD_ID": "213_30140", "RN_IDX": "보문로230번길_0" }, "geometry": { "type": "LineString", "coordinates": [ [ 127.422854912528621, 36.323146958423173 ], [ 127.422985324612895, 36.323183203132231 ], [ 127.424440260072771, 36.323657738544988 ] ] } },
-{ "type": "Feature", "properties": { "ALWNC_DE": "20100323", "RDS_MAN_NO": 1619, "MVM_RES_CD": "90", "RN": "중교로28번길", "RN_CD": "4295557", "ROAD_BT": 5.0, "ROAD_LT": 201.0, "SIG_CD": "30140", "WDR_RD_CD": "3", "RDS_DPN_SE": "0", "BAS_ID": "34917", "ROAD_ID": "1619_30140", "RN_IDX": "중교로28번길_0" }, "geometry": { "type": "LineString", "coordinates": [ [ 127.423000230024044, 36.325034512287068 ], [ 127.423291951611176, 36.324501256081184 ], [ 127.423652937139366, 36.323841369739071 ], [ 127.42369054605426, 36.323847752377816 ], [ 127.424233323736914, 36.324018749977135 ] ] } }
-]
-}

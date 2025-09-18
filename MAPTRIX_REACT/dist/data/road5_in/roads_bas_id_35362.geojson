@@ -1,9 +1,0 @@
-{
-"type": "FeatureCollection",
-"name": "roads_bas_id_35362",
-"crs": { "type": "name", "properties": { "name": "urn:ogc:def:crs:OGC:1.3:CRS84" } },
-"features": [
-{ "type": "Feature", "properties": { "ALWNC_DE": "20110624", "RDS_MAN_NO": 2082, "MVM_RES_CD": "90", "RN": "봉우로8번길", "RN_CD": "4709107", "ROAD_BT": 15.0, "ROAD_LT": 147.639, "SIG_CD": "30170", "WDR_RD_CD": "3", "RDS_DPN_SE": "0", "BAS_ID": "35362", "ROAD_ID": "2082_30170", "RN_IDX": "봉우로8번길_0" }, "geometry": { "type": "LineString", "coordinates": [ [ 127.332485226602941, 36.302163392031183 ], [ 127.334128353368968, 36.302127510610426 ] ] } },
-{ "type": "Feature", "properties": { "ALWNC_DE": "20110624", "RDS_MAN_NO": 2083, "MVM_RES_CD": "90", "RN": "봉우로30번길", "RN_CD": "4709115", "ROAD_BT": 15.0, "ROAD_LT": 148.96, "SIG_CD": "30170", "WDR_RD_CD": "3", "RDS_DPN_SE": "0", "BAS_ID": "35362", "ROAD_ID": "2083_30170", "RN_IDX": "봉우로30번길_0" }, "geometry": { "type": "LineString", "coordinates": [ [ 127.332505141638649, 36.304190522696715 ], [ 127.334143772841855, 36.304185995210126 ] ] } }
-]
-}

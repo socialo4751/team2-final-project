@@ -1,9 +1,0 @@
-{
-"type": "FeatureCollection",
-"name": "roads_bas_id_34958",
-"crs": { "type": "name", "properties": { "name": "urn:ogc:def:crs:OGC:1.3:CRS84" } },
-"features": [
-{ "type": "Feature", "properties": { "ALWNC_DE": "20100226", "RDS_MAN_NO": 455, "MVM_RES_CD": "90", "RN": "계룡로904번길", "RN_CD": "4295021", "ROAD_BT": 9.0, "ROAD_LT": 721.0, "SIG_CD": "30140", "WDR_RD_CD": "3", "RDS_DPN_SE": "0", "BAS_ID": "34958", "ROAD_ID": "455_30140", "RN_IDX": "계룡로904번길_0" }, "geometry": { "type": "LineString", "coordinates": [ [ 127.40739383522795, 36.319462269884831 ], [ 127.407314966857584, 36.319439765355746 ], [ 127.406253699142866, 36.319095582994301 ] ] } },
-{ "type": "Feature", "properties": { "ALWNC_DE": "20100226", "RDS_MAN_NO": 456, "MVM_RES_CD": "90", "RN": "계룡로918번길", "RN_CD": "4295023", "ROAD_BT": 9.0, "ROAD_LT": 778.0, "SIG_CD": "30140", "WDR_RD_CD": "3", "RDS_DPN_SE": "0", "BAS_ID": "34958", "ROAD_ID": "456_30140", "RN_IDX": "계룡로918번길_0" }, "geometry": { "type": "LineString", "coordinates": [ [ 127.407651301501616, 36.318561826728768 ], [ 127.407529915214624, 36.31852158770095 ], [ 127.406753235901988, 36.318290134658518 ], [ 127.406627346613249, 36.318259966559836 ], [ 127.406619652346777, 36.318257910927109 ] ] } }
-]
-}

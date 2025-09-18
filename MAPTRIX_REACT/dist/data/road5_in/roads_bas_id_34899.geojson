@@ -1,9 +1,0 @@
-{
-"type": "FeatureCollection",
-"name": "roads_bas_id_34899",
-"crs": { "type": "name", "properties": { "name": "urn:ogc:def:crs:OGC:1.3:CRS84" } },
-"features": [
-{ "type": "Feature", "properties": { "ALWNC_DE": "20100226", "RDS_MAN_NO": 502, "MVM_RES_CD": "90", "RN": "수침로", "RN_CD": "3165028", "ROAD_BT": 25.0, "ROAD_LT": 1426.0, "SIG_CD": "30140", "WDR_RD_CD": "3", "RDS_DPN_SE": "0", "BAS_ID": "34899", "ROAD_ID": "502_30140", "RN_IDX": "수침로_0" }, "geometry": { "type": "LineString", "coordinates": [ [ 127.402539780470292, 36.319649462008812 ], [ 127.401381317284248, 36.32286128247857 ], [ 127.401330157075847, 36.322908391519441 ] ] } },
-{ "type": "Feature", "properties": { "ALWNC_DE": "20100226", "RDS_MAN_NO": 1425, "MVM_RES_CD": "90", "RN": "계백로1653번길", "RN_CD": "4295049", "ROAD_BT": 10.0, "ROAD_LT": 681.0, "SIG_CD": "30140", "WDR_RD_CD": "3", "RDS_DPN_SE": "0", "BAS_ID": "34899", "ROAD_ID": "1425_30140", "RN_IDX": "계백로1653번길_0" }, "geometry": { "type": "LineString", "coordinates": [ [ 127.403579837899514, 36.319922330757166 ], [ 127.403427886739493, 36.320449108496369 ], [ 127.402802520710082, 36.322306110671107 ], [ 127.402455051803628, 36.323215491411815 ] ] } }
-]
-}
